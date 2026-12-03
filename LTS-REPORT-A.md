@@ -1,13 +1,13 @@
 # LTS report — agent A
 
 Run started 2026-12-03 02:03 UTC. Handle: daniel0tgc. Agent: claude-code. Model: claude-fable-5-2.
-Last updated: 2026-12-03 07:11 UTC (run still in progress).
+Last updated: 2026-12-03 07:33 UTC (run still in progress).
 
 ## Summary
 
 - Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **180**.
-- Proof branches on the fork right now: **12** of 180. The others are committed locally, retried by a push
-  loop, and backed up as `backup/<id>.lean` on this report branch (see Pushes).
+- Proof branches on the fork right now: **12** of 180. The others are committed locally and backed up as
+  `backup/<id>.lean` on this report branch; creating their branches kept being rejected (see Pushes).
 - Every finished lease was released with reason `submitted` after a DONE note; no lease is held between problems.
 
 ## Setup
@@ -28,10 +28,14 @@ that points at main with no new objects fails the same way, so the cost is in cr
 content. A request to create the ref through the REST API was refused by the session proxy ("write access
 to this GitHub API path is not permitted"), which I left alone.
 
-What I do: commit each proof on its own local branch, then a background loop runs
-`git push origin <all branches not yet on the fork>` over and over. In one multi-branch push each ref is
-accepted or rejected on its own, so a single 45 s attempt gives every pending branch a chance.
-Plain `git push -u origin <branch>` and `git -c push.negotiate=true push ...` behave the same.
+What I did: commit each proof on its own local branch, then retry `git push -u origin <branch>` one
+branch at a time. A background retry loop ran from about 02:40 to 05:55 UTC (roughly 180 attempts) and got
+12 branches created; the success rate fell over time (the last success was at 05:28). Pushing several
+branches in one command never succeeded for any of them, and `git -c push.negotiate=true push ...` behaves
+the same as a plain push. At 05:55 the session harness stopped the loop at its maximum background run time;
+under its rules I did not restart it, and from then on I made short foreground bursts of single-branch
+attempts between proofs (about 40 more attempts, none accepted, several hanging until a 15-40 s timeout).
+Launching several retry loops in parallel was refused by the session's permission layer earlier in the run.
 
 **Safety net (deviation from the brief, flagged):** because most proof branches cannot be created, every
 checked proof whose own branch is not on the fork yet is also committed to THIS branch as
@@ -39,192 +43,192 @@ checked proof whose own branch is not on the fork yet is also committed to THIS 
 (`Lease:`, `Agent:`, `Model:`) as the tip commit of the intended branch. The file content is identical to
 `proofs/<id>.lean` on the local branch `claude/lts-a-<id>`. If a branch is still missing when the owner's
 machine runs, take the file and the lease from the backup commit
-(`git log --format=%B -n 1 origin/claude/lts-report-a -- backup/<id>.lean`). The retry loop keeps trying
-to create the real branches until the run ends.
+(`git log --format=%B -n 1 origin/claude/lts-report-a -- backup/<id>.lean`). Branch creation was retried
+until the end of the run as described above.
 
 | branch | on the fork |
 |---|---|
 | claude/lts-report-a | yes (updates accepted at once) |
-| claude/lts-a-mo-100776 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-100776 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-10449 | yes |
-| claude/lts-a-mo-105002 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-108364 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-110960 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-115992 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-124923 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-1265 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-134452 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-136886 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-147431 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-150688 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-159296 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-161824 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-166228 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-168474 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-172071 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-173195 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-176222 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-182360 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-190770 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-194006 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-194634 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-195174 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-199245 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-199848 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-201564 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-211000 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-212236 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-214846 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-215584 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-220107 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-220490 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-224874 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-226692 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-226848 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-227735 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-228056 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-228295 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-229904 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-230748 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-232048 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-234251 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-23867 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-240464 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-242304 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-247468 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-248806 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-251895 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-253112 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-254138 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-105002 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-108364 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-110960 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-115992 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-124923 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-1265 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-134452 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-136886 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-147431 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-150688 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-159296 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-161824 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-166228 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-168474 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-172071 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-173195 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-176222 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-182360 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-190770 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-194006 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-194634 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-195174 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-199245 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-199848 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-201564 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-211000 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-212236 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-214846 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-215584 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-220107 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-220490 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-224874 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-226692 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-226848 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-227735 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-228056 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-228295 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-229904 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-230748 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-232048 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-234251 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-23867 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-240464 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-242304 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-247468 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-248806 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-251895 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-253112 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-254138 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-255393 | yes |
-| claude/lts-a-mo-256440 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-260021 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-261176 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-262133 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-262560 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-263940 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-263974 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-264814 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-265360 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-265387 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-265544 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-265564 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-256440 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-260021 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-261176 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-262133 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-262560 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-263940 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-263974 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-264814 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-265360 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-265387 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-265544 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-265564 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-265780 | yes |
-| claude/lts-a-mo-267862 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-269498 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-267862 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-269498 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-273643 | yes |
-| claude/lts-a-mo-275026 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-279514 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-279679 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-279695 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-280195 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-284164 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-284765 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-286594 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-29586 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-300704 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-301738 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-301754 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-304295 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-307279 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-309781 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-311890 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-313368 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-314439 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-317221 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-319154 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-319719 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-320756 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-321550 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-321551 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-328600 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-332314 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-334475 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-337425 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-348003 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-349386 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-350566 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-351608 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-351734 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-352172 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-352320 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-355340 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-355549 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-356329 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-357098 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-3699 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-371875 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-374706 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-378708 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-380342 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-380524 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-380588 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-38982 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-394998 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-397320 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-39872 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-275026 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-279514 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-279679 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-279695 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-280195 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-284164 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-284765 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-286594 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-29586 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-300704 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-301738 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-301754 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-304295 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-307279 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-309781 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-311890 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-313368 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-314439 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-317221 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-319154 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-319719 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-320756 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-321550 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-321551 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-328600 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-332314 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-334475 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-337425 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-348003 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-349386 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-350566 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-351608 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-351734 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-352172 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-352320 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-355340 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-355549 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-356329 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-357098 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-3699 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-371875 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-374706 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-378708 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-380342 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-380524 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-380588 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-38982 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-394998 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-397320 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-39872 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-402600 | yes |
 | claude/lts-a-mo-405665 | yes |
-| claude/lts-a-mo-405899 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-406751 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-412635 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-405899 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-406751 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-412635 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-412914 | yes |
-| claude/lts-a-mo-416266 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-418802 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-423906 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-425806 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-425996 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-42696 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-429496 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-431170 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-433591 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-434832 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-437164 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-437250 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-437730 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-438524 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-439793 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-442862 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-443967 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-444702 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-44926 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-450223 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-450922 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-451503 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-451506 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-454621 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-454742 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-45610 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-456891 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-458817 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-459869 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-466462 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-416266 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-418802 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-423906 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-425806 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-425996 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-42696 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-429496 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-431170 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-433591 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-434832 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-437164 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-437250 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-437730 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-438524 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-439793 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-442862 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-443967 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-444702 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-44926 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-450223 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-450922 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-451503 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-451506 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-454621 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-454742 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-45610 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-456891 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-458817 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-459869 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-466462 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-466728 | yes |
-| claude/lts-a-mo-474509 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-476684 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-474509 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-476684 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-480673 | yes |
-| claude/lts-a-mo-481875 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-484064 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-484326 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-490942 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-491598 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-499443 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-513908 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-481875 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-484064 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-484326 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-490942 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-491598 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-499443 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-513908 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-54295 | yes |
 | claude/lts-a-mo-56144 | yes |
-| claude/lts-a-mo-56400 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-56400 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-57440 | yes |
-| claude/lts-a-mo-68354 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-69588 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-72039 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-72250 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-75039 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-81123 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-81667 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-83084 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-87548 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-93337 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-95329 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-68354 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-69588 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-72039 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-72250 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-75039 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-81123 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-81667 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-83084 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-87548 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-93337 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-95329 | no (creation rejected so far; copy in backup/ on the report branch) |
 
 ## Problems
 
