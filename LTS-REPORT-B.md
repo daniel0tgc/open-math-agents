@@ -161,6 +161,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 182 | **mo-344619** | open | 8 | No Lean file. Checked on paper, against the Lean definitions, the rare-event counterexample another agent announced (one-dimensional Z = +-1 with small probability p): the target is false as formalised. Did not duplicate: two open PRs by others carry the id. Note with the verification; released `other`. Open rejections: 0. |
 | 183 | **oeis-a277879** | open | 2 | Nothing proved. Rassias conjecture (Sophie-Germain-type existence uniform in p), open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 184 | **wp-triangular-billiards-...** | open | 2 | Nothing proved. Periodic billiard path in every triangle: famous open problem (obtuse case). DEAD END note; released `too_hard`. Open rejections: 0. |
+| 185 | **oeis-a220781** | open | 2 | Nothing proved. Transcendence of (log 2)^(log 2): open, conditional on Schanuel. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
