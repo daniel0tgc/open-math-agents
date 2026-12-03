@@ -84,6 +84,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 105 | **mo-132405** | open | 0 | Already proved on upstream main; auto-released `other`, no work. |
 | 106 | **arxiv-2402.06090** | open | 6 | Nothing proved. Research conjecture (spanning-tree polynomial homaloidal iff graph chordal); definitions faithful, no degenerate route, converse is open and the known direction needs explicit birational inverses in a fraction field. Also noted that all statement definitions are private. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 107 | **Mandelbrot.MLC** | open | 2 | Nothing proved. Local connectivity of the Mandelbrot set (famous open conjecture); existing reduction on main leaves exactly the open part. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 108 | **oeis-a358153** | open | 2 | Nothing proved. EKG-type surjectivity of a lexicographically earliest spiral sequence; open, eight earlier dead-end notes agree. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
