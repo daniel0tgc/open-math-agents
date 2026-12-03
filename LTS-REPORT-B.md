@@ -221,3 +221,52 @@ theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R2_H1_R3_H1_R2_H3_R3_H3_R41.H3
   PR titles.
 - A background retry loop for `git push` was declined by the session's permission layer.
 - No host was refused: lefttosolve.com, github.com fetch and the GitHub search API all answered.
+
+## Kind of result, per checked file (owner direction 23:00Z, item b)
+
+Honest summary first: **none of these settles a well-known open problem.** Legend:
+Q = the question as formalised (an unanswered forum/paper question, not a famous conjecture);
+S = special case or a single instance of the question;
+R = routine or known lemma filed under an "open" label;
+D = disproof of a statement that is false as formalised (usually a misformalisation or an over-strong reading);
+X = degenerate statement (proves nothing about the source problem).
+
+| File (`backup/<id>.lean`) | Kind | One line |
+|---|---|---|
+| Erdos1052...R41.H3 | R | One small step of another agent's reduction tree for Erdos 1052; the tree's open leaves remain open. |
+| arxiv-2605.30499 | R | A routine lemma of the paper, direct corollary of a Mathlib theorem. |
+| mo-378391 | D | Statement false at k = 4 as formalised; elementary counterexample. |
+| oeis-a131012 | D | The formal statement appears to swap the two sequences; false as written. |
+| oeis-a332067 | R | The entry's "we know that" remark, not its conjecture. |
+| arxiv-2602.18215 | R | A calculus lemma from the paper. |
+| mo-491013 | D | Equivalence false at n = 2, r = 1 as formalised (threshold off by one). |
+| mo-168669 | S | Model case only (the hyperbola has two branches). |
+| mo-368321 | R | Pointwise Cole-Hopf computation, not the uniqueness question. |
+| arxiv-2101.01879 | R | Classical p-integrality of zeta values via von Staudt-Clausen. |
+| oeis-a350417 | X | Sequence defined as a lookup table of the conjectured values. |
+| mo-304445 | D | A constant in the formal statement is wrong ((2 pi)^2, not 2 pi). |
+| mo-455975 | Q | ZFC example answering the question as formalised; I did not verify whether the forum thread already has this answer. |
+| mo-288056 | S | Finite table (n <= 4), not the general formula. |
+| mo-56144 | X | Literally Dirichlet's theorem from Mathlib; does not express the question. |
+| arxiv-2303.04446 | D | Formalised "necessity" claim is false; explicit counterexample system. Likely an over-strong formalisation of the paper's conjecture. |
+| arxiv-2510.09588 | R | Numerical bookkeeping along a tower of surfaces. |
+| mo-507618 | Q | Existence of directed inverse limits of pre-Hilbert spaces with contractions, as formalised; standard-flavoured, may be known. |
+| mo-368780 | X | Five numerical facts about one scalar example. |
+| mo-484326 | R | The easy proposition quoted in the question. |
+| arxiv-2611.02025 | R | Elementary optimisation facts from the paper. |
+| mo-78205 | R | Reformulation of an ellipsoid condition as linear constraints. |
+| arxiv-2012.02244 | R | Energy conservation and a basic bound for the Toda chain. |
+| arxiv-1803.08472 | S | One worked example from the paper. |
+| arxiv-2103.00102 | R | A continuity lemma. |
+| mo-156128 | S | Five tabulated values (finite computation). |
+| mo-416024 | S | The k = 3 case only (classical Ramanujan family). |
+| mo-138630 | X | Two partial-fraction identities unrelated to the question. |
+| mo-308598 | X | Textbook fact about finitely generated modules, not the group-ring question. |
+| mo-323527 | D/Q | Disproof of the statement as formalised: no dense connected subset of the Cantor fan has all pairwise intersections of connected subsets connected. The argument is short, so either the forum question intends something stronger than its literal wording or it is simply answered in the negative; I cannot tell which. |
+| arxiv-1804.10183 | R | i.i.d. time-reversal and independence identity. |
+| mo-327662 | R | Limit independent of tags, by interleaving; first sub-question only. |
+| mo-137141 | S | Invariance under one specific shear only. |
+| arxiv-2307.03144 | R | Reflection identities used in the paper, not its conjecture. |
+| arxiv-2610.27814 | R | One algebraic identity from the paper. |
+| mo-34657 | R | Cohn's textbook proposition in typed form. |
+| mo-242605 | R | A crude counting bound; coprimality unused. |
