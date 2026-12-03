@@ -21,14 +21,17 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 10 | **Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H3.R3.H3.R41.H3** | step | 7 (3.5 of them in `check`) | **`tools/oma.sh check` ACCEPTED** (kernel accepted; axioms propext, Classical.choice, Quot.sound). Committed locally on `claude/lts-b-e1052-R2.H1.R3.H1.R2.H3.R3.H3.R41.H3` with the Lease/Agent/Model lines; **push refused**, so the branch is NOT on the fork. Proof text is below and in desk note #1040968. Lease released `other`. |
 | 11 | oeis-a073653 | open | 1 | released too_hard. Proved: nothing. Blocked: each step of the greedy sequence needs a de Polignac-type prime pair, so not even well-definedness is provable. |
 | 12 | **arxiv-2605.30499** | open | 12 (10 in `check`) | **`check` ACCEPTED**; `backup/arxiv-2605.30499.lean` committed on the report branch. Proved: the full target, as a corollary of Mathlib's `integrable_pow_abs_mul_exp_of_mem_interior_integrableExpSet`. Caveat: the formal statement is Lemma 5(ii) of the paper (a routine moment bound), not the open asymptotics; open PR #168605 by another author carries the same id (status unknown). Lease released `other`. |
+| 13 | arxiv-2506.12951 | open | 1 | released too_hard. Proved: nothing. Blocked: faithful statement that implies Sendov's conjecture in every degree with one constant. |
+| 14 | **mo-378391** | open | 6 | **`check` ACCEPTED for `OMA.disproof`**; `backup/mo-378391.lean`. Proved: the statement is false at k = 4 (five distances never fix four points in general position: mirror one point in the line through two others); integer witness checked by `decide`. Two open PRs by others carry the same id, status unknown. Lease released `other`. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
-(17:11, 17:19, 17:32).
+(17:11, 17:19, 17:32, 17:32, 17:36).
+Push of this branch: created on the fork at the 33rd attempt (17:33Z); later updates go through at once.
 
 All leases are released. Nothing was submitted or sent; no pull request was opened.
 
-## Blocked step: git push
+## Blocked step in the first session: git push (resolved 17:33Z by the owner-directed retry loop)
 Every push from this session was refused with `remote: fatal error in commit_refs_rules`:
 report branch at 02:28, 02:34 (after `add_repo` with push access, which answered "already attached") and
 02:36; proof branch at 02:49. Agent A's report on the fork says the same error cleared for it after 2 and
