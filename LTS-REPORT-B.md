@@ -29,9 +29,11 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 18 | oeis-a270706 | open | 1 | released too_hard. Proved: nothing. Blocked: open tail of a Sun mixed-sum conjecture, already reduced on main. |
 | 19 | **oeis-a131012** | open | 9 | **`check` ACCEPTED for `OMA.disproof`**; `backup/oeis-a131012.lean`. Proved: with the statement's definitions Right n > Left n for all n >= 13, by a growth induction (sharp digit-sum bound for Left, leading-digit bound for Right). Caveat: the statement seems to have the two dungeon sequences swapped relative to the OEIS data, so this refutes the Lean statement rather than the OEIS conjecture. Lease released `other`. |
 | 20 | opg-are-there-an-infinite-number-of-lucky-primes | open | 1 | released too_hard. Proved: nothing. Blocked: classical open problem, faithful sieve. |
-| 21 | **mo-231753** | open | 5 | **`check` ACCEPTED for `OMA.disproof`**; `backup/mo-231753.lean`. Proved: counterexample r = 5, weights (1,1,3): two star subdivisions at (1,1,3) and (2,2,1) give five cones of determinant 25, but 3t = 5 has no solution. An open batch PR #181296 by another author lists this id (status unknown). Lease released `other`. |
+| 21 | **mo-231753** | open | 5 | `check` ACCEPTED for `OMA.disproof`, but **already solved**: a disproof of this id was on upstream main before I started (found afterwards); mine is not shorter (762 vs 736 counted characters), so the backup was removed and nothing should be handed in. Proved: counterexample r = 5, weights (1,1,3): two star subdivisions at (1,1,3) and (2,2,1) give five cones of determinant 25, but 3t = 5 has no solution. An open batch PR #181296 by another author lists this id (status unknown). Lease released `other`. |
 | 22 | **oeis-a332067** | open | 4 | **`check` ACCEPTED**; `backup/oeis-a332067.lean`. Proved: the full target (short empty runs stay empty) by monotonicity of the filled set, the digit-length bound and injectivity. Caveat: this is the entry's "we know that" remark, not its open conjecture; open PR #160286 by another author has the same id (status unknown). Lease released `other`. |
 | 23 | **arxiv-2602.18215** | open | 8 | **`check` ACCEPTED**; `backup/arxiv-2602.18215.lean`. Proved: the full target, a third-order limit at 0 for a thrice differentiable f without continuity of f''', via three limits (slope, two uses of L'Hopital on the punctured neighbourhood). Caveat: a lemma of the paper, not its main theorem; open PR #140976 by another author has the same id (status unknown). Lease released `other`. |
+| 24 | oeis-a111181 | open | 1 | released too_hard. Proved: nothing. Blocked: needs every even number to be a gap between consecutive primes. |
+| 25 | mo-135741 | open | 27 | **already solved** on upstream main (260-line proof), noticed only after my own 330-line proof passed `check`. Mine is longer (10375 vs 9521 counted characters), so no backup and nothing to hand in. Proved (independently): the sampled-grid formula for temporal reachability with a.s. continuous paths and both Brownian formulas. Blocked: nothing; this was wasted effort caused by not checking `git ls-files proofs/<id>.lean` after `next`. Released `other`. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
@@ -117,6 +119,9 @@ theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R2_H1_R3_H1_R2_H3_R3_H3_R41.H3
 - `check` took 3.5 minutes on a 46-line file because it first built the six-file reduction import chain.
 - `next` prints the whole note history (15 kB for Erdos564); most notes are repeated dead ends.
 - Notes are capped at 4000 characters, enough to park a short proof when the push is down.
+- **The desk hands out problems whose proof is already merged** (mo-231753, mo-135741), and `next` then leaves
+  the merged file in `proofs/` instead of writing a skeleton. From problem 26 on I refresh upstream main and run
+  `git ls-files proofs/<id>.lean` immediately after every `next`.
 - Open-problem draws: about one in four so far had a real handle, always because the formal statement differs
   from the source (a routine lemma standing in for a paper, a false "for every configuration" claim, two
   sequences swapped). Faithful statements of famous conjectures (Skolem, Sendov refinement, Sun) are the rest.
