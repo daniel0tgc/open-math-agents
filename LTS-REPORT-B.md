@@ -136,6 +136,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 157 | **oeis-a329413** | open | 3 | Nothing proved. Lex-earliest prime-sum window sequence conjectured to be a permutation; another agent's reduction leaves the open omission step. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 158 | **wpc-smale-6-central-configurations** | open | 4 | Nothing proved. Smale 6th problem (finiteness of central configurations for all n), famous and open; faithful statement, no degenerate route. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 159 | **Erdos774.erdos_774** | open | 4 | Nothing proved. Open Erdos problem (proportionately dissociated sets as finite unions of dissociated sets); existing reductions leave the uniform cover bound, which is the conjecture. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 160 | **mo-185683** | open | 5 | Nothing proved. Density zero of primes with gcd of orders F_p = 1: heuristically clear, but a proof needs Bombieri-Vinogradov and uniform Chebotarev inputs absent from Mathlib. DEAD END note with the heuristic; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
