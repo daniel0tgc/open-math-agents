@@ -124,6 +124,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 145 | **mo-58793** | open | 3 | Nothing proved. Needs a non-parallelizable manifold with tangent bundle diffeomorphic to a product: requires obstruction theory and explicit diffeomorphisms absent from Mathlib. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 146 | **mo-314508** | open | 4 | Nothing proved. NP-completeness of a cycle-pair problem in an honest Turing-machine formalisation: needs explicit TM2 verifiers and a Cook-Levin theorem, none in Mathlib; hardness itself unresolved. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 147 | **mo-420110** | open | 2 | **`check` ACCEPTED** (5 lines); `backup/mo-420110.lean`. Not on upstream main at 23:18Z. Kind: **X, degenerate statement** (a matrix-valued function is the sum of its entries times matrix units); flagged in the desk note. Lease released `other`. Open rejections: 0. |
+| 148 | **opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded** | open | 5 | Nothing proved. Gyarfas-Sumner conjecture; read the merged R1 reduction (handles trees on <= 3 vertices), its remaining hypothesis is the conjecture for larger trees, no smaller open step. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
