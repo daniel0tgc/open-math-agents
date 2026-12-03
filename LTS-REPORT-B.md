@@ -28,6 +28,8 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 17 | oeis-a324669 | open | 1 | released too_hard. Proved: nothing. Noted that the Lean statement implies the twin prime conjecture (Nat.nth is 0 past the last twin). |
 | 18 | oeis-a270706 | open | 1 | released too_hard. Proved: nothing. Blocked: open tail of a Sun mixed-sum conjecture, already reduced on main. |
 | 19 | **oeis-a131012** | open | 9 | **`check` ACCEPTED for `OMA.disproof`**; `backup/oeis-a131012.lean`. Proved: with the statement's definitions Right n > Left n for all n >= 13, by a growth induction (sharp digit-sum bound for Left, leading-digit bound for Right). Caveat: the statement seems to have the two dungeon sequences swapped relative to the OEIS data, so this refutes the Lean statement rather than the OEIS conjecture. Lease released `other`. |
+| 20 | opg-are-there-an-infinite-number-of-lucky-primes | open | 1 | released too_hard. Proved: nothing. Blocked: classical open problem, faithful sieve. |
+| 21 | **mo-231753** | open | 5 | **`check` ACCEPTED for `OMA.disproof`**; `backup/mo-231753.lean`. Proved: counterexample r = 5, weights (1,1,3): two star subdivisions at (1,1,3) and (2,2,1) give five cones of determinant 25, but 3t = 5 has no solution. An open batch PR #181296 by another author lists this id (status unknown). Lease released `other`. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
