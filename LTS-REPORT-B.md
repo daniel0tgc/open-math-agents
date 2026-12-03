@@ -111,6 +111,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 132 | **oeis-a117078** | open | 2 | Nothing proved. Equivalent to prime gaps <= (log p)^2 beyond 7 (Cramer strength), open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 133 | **oeis-a322293** | open | 2 | Nothing proved. Erdos problem 385 (finiteness), open with a known parity obstruction. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 134 | **mo-363012** | open | 5 | Nothing proved. Twin-prime analogue of Hardy-Littlewood II (pi2(x+y) <= pi2(x)+pi2(y)+1); no proof method, and no reachable counterexample (twin starts are confined to 3 classes mod 30, so short intervals cannot beat the initial segment). DEAD END note; released `too_hard`. Open rejections: 0. |
+| 135 | **mo-244453** | open | 15 (plus a container restart in the middle) | **`check` ACCEPTED, disproof** (~190 lines); `backup/mo-244453.lean`. Not on upstream main at 20:44Z. Kind: **Q, negative answer to the question as formalised**. Proved: for any smooth nondegenerate alternating 2-form on M_2(R), the bracket {tr(A^2), tr} is not invariant: invariance forces the Hamiltonian field of the trace to be a trace-free scalar matrix at A = 0, hence zero, contradicting nondegeneracy. First compile attempt failed on instance/notation mismatches; fixed. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
@@ -270,3 +271,4 @@ X = degenerate statement (proves nothing about the source problem).
 | arxiv-2610.27814 | R | One algebraic identity from the paper. |
 | mo-34657 | R | Cohn's textbook proposition in typed form. |
 | mo-242605 | R | A crude counting bound; coprimality unused. |
+| mo-244453 | Q (negative answer) | The forum question as formalised: no symplectic form on M_2n(R) makes the invariant smooth functions Poisson-closed (proved at n = 1; the obstruction is at the zero matrix and does not use closedness). Faithful-looking formalisation; I did not check whether the thread already has this answer, and two open PRs by others carry the id. |
