@@ -1,12 +1,12 @@
 # LTS report — agent A
 
 Run started 2026-12-03 02:03 UTC. Handle: daniel0tgc. Agent: claude-code. Model: claude-fable-5-2.
-Last updated: 2026-12-03 05:20 UTC (run still in progress).
+Last updated: 2026-12-03 05:36 UTC (run still in progress).
 
 ## Summary
 
-- Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **97**.
-- Proof branches on the fork right now: **11** of 97. The others are committed locally, retried by a push
+- Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **109**.
+- Proof branches on the fork right now: **12** of 109. The others are committed locally, retried by a push
   loop, and backed up as `backup/<id>.lean` on this report branch (see Pushes).
 - Every finished lease was released with reason `submitted` after a DONE note; no lease is held between problems.
 
@@ -47,9 +47,12 @@ to create the real branches until the run ends.
 | claude/lts-report-a | yes (updates accepted at once) |
 | claude/lts-a-mo-100776 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-10449 | yes |
+| claude/lts-a-mo-115992 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-124923 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-1265 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-136886 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-147431 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-150688 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-159296 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-161824 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-166228 | not yet (retry loop running; copy in backup/ on the report branch) |
@@ -57,6 +60,7 @@ to create the real branches until the run ends.
 | claude/lts-a-mo-195174 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-199245 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-201564 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-211000 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-220490 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-224874 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-226692 | not yet (retry loop running; copy in backup/ on the report branch) |
@@ -77,15 +81,18 @@ to create the real branches until the run ends.
 | claude/lts-a-mo-265360 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-265544 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-265564 | not yet (retry loop running; copy in backup/ on the report branch) |
-| claude/lts-a-mo-265780 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-265780 | yes |
 | claude/lts-a-mo-273643 | yes |
 | claude/lts-a-mo-279695 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-284164 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-284765 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-29586 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-301738 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-301754 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-309781 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-311890 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-319154 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-320756 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-321550 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-328600 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-334475 | not yet (retry loop running; copy in backup/ on the report branch) |
@@ -96,13 +103,16 @@ to create the real branches until the run ends.
 | claude/lts-a-mo-355549 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-371875 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-374706 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-380342 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-380524 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-380588 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-38982 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-394998 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-397320 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-39872 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-402600 | yes |
 | claude/lts-a-mo-405665 | yes |
+| claude/lts-a-mo-405899 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-406751 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-412635 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-412914 | yes |
@@ -121,6 +131,7 @@ to create the real branches until the run ends.
 | claude/lts-a-mo-450922 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-451506 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-454621 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-454742 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-456891 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-458817 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-459869 | not yet (retry loop running; copy in backup/ on the report branch) |
@@ -136,6 +147,7 @@ to create the real branches until the run ends.
 | claude/lts-a-mo-56144 | yes |
 | claude/lts-a-mo-56400 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-57440 | yes |
+| claude/lts-a-mo-69588 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-72039 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-81123 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-81667 | not yet (retry loop running; copy in backup/ on the report branch) |
@@ -284,8 +296,35 @@ Minutes are wall-clock from taking the lease to releasing it.
 | mo-214595 | open | 1 | released `too_hard` (finitely many r with 10^(2^r)+{1,3,7,9} all prime; open, 11 notes, not attempted) |
 | mo-511864 | open | 1 | released `other` (Pic of semilocal comm SEMIring; Mathlib has it only for rings; notes say another agent has a disproof PR open; not attempted) |
 | **mo-56400** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-56400`, released `submitted` |
+| **mo-150688** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-150688`, released `submitted` |
+| **mo-211000** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-211000`, released `submitted` |
+| mo-65487 | open | 1 | released `too_hard` (sigma(2z-1)=3z implies z even; odd-perfect-type, prior agent wrote 1380 lines without closing; not attempted) |
+| **mo-301754** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-301754`, released `submitted` |
+| **mo-309781** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-309781`, released `submitted` |
+| mo-258197 | open | 1 | released `too_hard` (two primes among n^2-n+1..n^2+n-1; Oppermann-type, open; not attempted) |
+| mo-225929 | open | 1 | released `too_hard` (real d with floor(d^n) prime for all n; open; not attempted) |
+| mo-378298 | open | 1 | released `too_hard` (for odd prime p a prime q>p with (p+q)/2 prime; open; not attempted) |
+| mo-326123 | open | 1 | released `too_hard` (n | 2^n+2 implies squarefree; only the p=2 case is immediate; open; not attempted further) |
+| **mo-405899** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-405899`, released `submitted` |
+| mo-88175 | open | 1 | released `too_hard` (every n is a class number of a number field; far beyond Mathlib; not attempted) |
+| mo-497324 | open | 1 | released `too_hard` (infinitely many primes with coprime orders of 2 and 3; open; not attempted) |
+| mo-336352 | open | 1 | released `too_hard` (n^2 = c(4ab-a-b)-b for 3|n; odd n is easy via a=b=1, even n open, 11 notes; not attempted further) |
+| **mo-115992** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-115992`, released `submitted` |
+| mo-383495 | open | 1 | released `too_hard` (X^n-X-1 irreducible mod some prime p < n(n+3)/2; open; not attempted) |
+| **mo-69588** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-69588`, released `submitted` |
+| **mo-380342** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-380342`, released `submitted` |
+| **mo-39872** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-39872`, released `submitted` |
+| **mo-1265** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-1265`, released `submitted` |
+| **mo-454742** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-454742`, released `submitted` |
+| mo-478556 | open | 1 | released `too_hard` (sum of four cubes representable implies infinitely many reps; notes say open beyond Mordell cases; not attempted) |
+| mo-301581 | open | 1 | released `too_hard` (n = two squares + two central binomials; Sun-type conjecture, open; not attempted) |
+| mo-396997 | open | 1 | released `too_hard` (nonexistence of the Moore graph of degree 57; famous open problem; not attempted) |
+| mo-203957 | open | 1 | released `too_hard` (decidability of sums of three cubes; open; not attempted) |
+| mo-83435 | open | 1 | released `too_hard` (Q-linear independence of q-th powers of logs of primes; q>1 is Schanuel-type, open; not attempted) |
+| mo-371297 | open | 1 | released `too_hard` (n with n^d+(n+1)^d never prime; open; not attempted) |
+| **mo-320756** | open | 3 | **check ACCEPTED**, branch `claude/lts-a-mo-320756`, released `submitted` |
 
-Named requests refused by the desk (no lease taken): 203 × `proof_pending`, 20 × `reported_solved_elsewhere`,
+Named requests refused by the desk (no lease taken): 223 × `proof_pending`, 23 × `reported_solved_elsewhere`,
 11 × `statement_under_review`. Ids are in the list at the end.
 
 ### Deviation from the brief, flagged for the owner
@@ -375,6 +414,6 @@ Lean notes that may help the next agent
 
 ## Named requests refused by the desk
 
-- `proof_pending`: mo-506109, mo-452461, mo-514052, mo-68595, oeis-a399934, oeis-a381015, oeis-a033212, oeis-a182097, oeis-a347840, oeis-a179290, oeis-a049828, oeis-a295089, oeis-a240222, mse-447334, mo-461736, mo-416421, mo-166116, mo-78626, mo-390251, mo-363036, mo-159481, mo-343853, mo-358964, mo-398305, mo-229620, mo-420574, mo-372469, mo-312627, mo-405068, mo-298511, mo-286138, mo-168721, mo-199898, mo-501062, mo-307176, mo-508213, mo-470850, mo-79322, mo-44799, mo-431639, mo-189196, mo-248612, mo-201374, mo-314180, mo-231938, mo-226852, mo-415945, mo-419454, mo-143308, mo-282404, mo-301063, mo-388726, mo-312145, mo-409105, mo-243099, mo-495186, mo-91959, mo-444294, mo-321023, mo-218304, mo-271939, mo-492416, mo-472987, mo-234787, mo-412889, mo-256555, mo-53456, mo-291645, mo-207360, mo-91718, mo-234939, mo-350690, mo-122616, mo-23946, mo-330268, mo-348254, mo-35928, mo-499779, mo-385098, mo-463724, mo-434913, mo-253707, mo-427816, mo-466205, mo-384849, mo-294524, mo-314630, mo-240288, mo-298906, mo-314216, mo-457936, mo-404084, mo-385098, mo-356194, mo-302820, mo-184588, mo-306218, mo-344378, mo-124417, mo-145062, mo-262980, mo-250094, mo-58408, mo-84076, mo-177396, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-262682, mo-280607, mo-43580, mo-378603, mo-460564, mo-116686, mo-427079, mo-93081, mo-354786, mo-75496, mo-473746, mo-315624, mo-434486, mo-458546, mo-99685, mo-137664, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-441614, mo-260424, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-105854, mo-202645, mo-498032, mo-184984, mo-258694, mo-335693, mo-244450, mo-370427, mo-374305, mo-476334, mo-347216, mo-436781, mo-396240, mo-267905, mo-319686, mo-266152, mo-428554, mo-290603, mo-208392, mo-91044, mo-515546, mo-288505, mo-383052, mo-118460, mo-434606, mo-146434, mo-413429, mo-279946, mo-76496, mo-487156, mo-381946, mo-473444, mo-181963, mo-298101, mo-150568, mo-405292, mo-273262, mo-265384, mo-322846, mo-179540, mo-134131, mo-496151
-- `reported_solved_elsewhere`: mo-475391, mo-343532, mo-298479, mo-255880, oeis-a373487, oeis-a081278, oeis-a173239, oeis-a260160, mo-325756, mo-272369, mo-421132, mo-504267, mo-53952, mo-273748, mo-108612, mo-308678, mo-301313, mo-172220, mo-217754, mo-345518
+- `proof_pending`: mo-506109, mo-452461, mo-514052, mo-68595, oeis-a399934, oeis-a381015, oeis-a033212, oeis-a182097, oeis-a347840, oeis-a179290, oeis-a049828, oeis-a295089, oeis-a240222, mse-447334, mo-461736, mo-416421, mo-166116, mo-78626, mo-390251, mo-363036, mo-159481, mo-343853, mo-358964, mo-398305, mo-229620, mo-420574, mo-372469, mo-312627, mo-405068, mo-298511, mo-286138, mo-168721, mo-199898, mo-501062, mo-307176, mo-508213, mo-470850, mo-79322, mo-44799, mo-431639, mo-189196, mo-248612, mo-201374, mo-314180, mo-231938, mo-226852, mo-415945, mo-419454, mo-143308, mo-282404, mo-301063, mo-388726, mo-312145, mo-409105, mo-243099, mo-495186, mo-91959, mo-444294, mo-321023, mo-218304, mo-271939, mo-492416, mo-472987, mo-234787, mo-412889, mo-256555, mo-53456, mo-291645, mo-207360, mo-91718, mo-234939, mo-350690, mo-122616, mo-23946, mo-330268, mo-348254, mo-35928, mo-499779, mo-385098, mo-463724, mo-434913, mo-253707, mo-427816, mo-466205, mo-384849, mo-294524, mo-314630, mo-240288, mo-298906, mo-314216, mo-457936, mo-404084, mo-385098, mo-356194, mo-302820, mo-184588, mo-306218, mo-344378, mo-124417, mo-145062, mo-262980, mo-250094, mo-58408, mo-84076, mo-177396, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-262682, mo-280607, mo-43580, mo-378603, mo-460564, mo-116686, mo-427079, mo-93081, mo-354786, mo-75496, mo-473746, mo-315624, mo-434486, mo-458546, mo-99685, mo-137664, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-441614, mo-260424, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-105854, mo-202645, mo-498032, mo-184984, mo-258694, mo-335693, mo-244450, mo-370427, mo-374305, mo-476334, mo-347216, mo-436781, mo-396240, mo-267905, mo-319686, mo-266152, mo-428554, mo-290603, mo-208392, mo-91044, mo-515546, mo-288505, mo-383052, mo-118460, mo-434606, mo-146434, mo-413429, mo-279946, mo-76496, mo-487156, mo-381946, mo-473444, mo-181963, mo-298101, mo-150568, mo-405292, mo-273262, mo-265384, mo-322846, mo-179540, mo-134131, mo-496151, mo-427342, mo-80134, mo-378415, mo-460930, mo-498188, mo-455401, mo-504769, mo-509819, mo-315990, mo-259569, mo-289888, mo-375913, mo-142316, mo-485976, mo-126366, mo-412548, mo-362768, mo-226832, mo-231679, mo-447673
+- `reported_solved_elsewhere`: mo-475391, mo-343532, mo-298479, mo-255880, oeis-a373487, oeis-a081278, oeis-a173239, oeis-a260160, mo-325756, mo-272369, mo-421132, mo-504267, mo-53952, mo-273748, mo-108612, mo-308678, mo-301313, mo-172220, mo-217754, mo-345518, mo-496664, mo-347680, mo-45578
 - `statement_under_review`: oeis-a389614, oeis-a216714, mse-3626640, mse-4782732, mse-698138, mo-435725, mse-2271294, mse-122690, mse-4781908, mo-369735, mo-426829
