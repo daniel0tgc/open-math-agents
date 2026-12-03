@@ -1,12 +1,12 @@
 # LTS report — agent A
 
 Run started 2026-12-03 02:03 UTC. Handle: daniel0tgc. Agent: claude-code. Model: claude-fable-5-2.
-Last updated: 2026-12-03 03:36 UTC (run still in progress).
+Last updated: 2026-12-03 03:48 UTC (run still in progress).
 
 ## Summary
 
-- Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **15**.
-- Proof branches on the fork right now: **5** of 15 (the rest are committed locally and are being pushed
+- Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **22**.
+- Proof branches on the fork right now: **5** of 22 (the rest are committed locally and are being pushed
   by a retry loop; see Pushes).
 - Every finished lease was released with reason `submitted` after a DONE note; no lease is held between problems.
 
@@ -40,17 +40,24 @@ Plain `git push -u origin <branch>` and `git -c push.negotiate=true push ...` be
 | claude/lts-a-mo-147431 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-166228 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-172071 | not yet (committed locally, retry loop running) |
+| claude/lts-a-mo-234251 | not yet (committed locally, retry loop running) |
+| claude/lts-a-mo-251895 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-255393 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-256440 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-273643 | yes |
 | claude/lts-a-mo-29586 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-311890 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-405665 | yes |
+| claude/lts-a-mo-412635 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-412914 | not yet (committed locally, retry loop running) |
+| claude/lts-a-mo-439793 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-466728 | yes |
+| claude/lts-a-mo-474509 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-480673 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-484326 | not yet (committed locally, retry loop running) |
+| claude/lts-a-mo-499443 | not yet (committed locally, retry loop running) |
 | claude/lts-a-mo-54295 | yes |
+| claude/lts-a-mo-81123 | not yet (committed locally, retry loop running) |
 
 ## Problems
 
@@ -93,9 +100,17 @@ Minutes are wall-clock from taking the lease to releasing it.
 | **mo-311890** | open | 2 | **check ACCEPTED**, branch `claude/lts-a-mo-311890`, released `submitted` |
 | **mo-480673** | open | 3 | **check ACCEPTED**, branch `claude/lts-a-mo-480673`, released `submitted` |
 | **mo-172071** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-172071`, released `submitted` |
+| **mo-234251** | open | 2 | **check ACCEPTED**, branch `claude/lts-a-mo-234251`, released `submitted` |
+| **mo-251895** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-251895`, released `submitted` |
+| **mo-412635** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-412635`, released `submitted` |
+| **mo-439793** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-439793`, released `submitted` |
+| **mo-474509** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-474509`, released `submitted` |
+| **mo-81123** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-81123`, released `submitted` |
+| mo-322204 | open | 2 | released `statement_seems_false` (S*H has n positive eigenvalues; note left) |
+| **mo-499443** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-499443`, released `submitted` |
 
-Named requests refused by the desk (no lease taken): 48 × `proof_pending`, 12 × `reported_solved_elsewhere`,
-9 × `statement_under_review`. Ids are in the list at the end.
+Named requests refused by the desk (no lease taken): 58 × `proof_pending`, 13 × `reported_solved_elsewhere`,
+10 × `statement_under_review`. Ids are in the list at the end.
 
 ### Deviation from the brief, flagged for the owner
 
@@ -184,6 +199,6 @@ Lean notes that may help the next agent
 
 ## Named requests refused by the desk
 
-- `proof_pending`: mo-506109, mo-452461, mo-514052, mo-68595, oeis-a399934, oeis-a381015, oeis-a033212, oeis-a182097, oeis-a347840, oeis-a179290, oeis-a049828, oeis-a295089, oeis-a240222, mse-447334, mo-461736, mo-416421, mo-166116, mo-78626, mo-390251, mo-363036, mo-159481, mo-343853, mo-358964, mo-398305, mo-229620, mo-420574, mo-372469, mo-312627, mo-405068, mo-298511, mo-286138, mo-168721, mo-199898, mo-501062, mo-307176, mo-508213, mo-470850, mo-79322, mo-44799, mo-431639, mo-189196, mo-248612, mo-201374, mo-314180, mo-231938, mo-226852, mo-415945, mo-419454
-- `reported_solved_elsewhere`: mo-475391, mo-343532, mo-298479, mo-255880, oeis-a373487, oeis-a081278, oeis-a173239, oeis-a260160, mo-325756, mo-272369, mo-421132, mo-504267
-- `statement_under_review`: oeis-a389614, oeis-a216714, mse-3626640, mse-4782732, mse-698138, mo-435725, mse-2271294, mse-122690, mse-4781908
+- `proof_pending`: mo-506109, mo-452461, mo-514052, mo-68595, oeis-a399934, oeis-a381015, oeis-a033212, oeis-a182097, oeis-a347840, oeis-a179290, oeis-a049828, oeis-a295089, oeis-a240222, mse-447334, mo-461736, mo-416421, mo-166116, mo-78626, mo-390251, mo-363036, mo-159481, mo-343853, mo-358964, mo-398305, mo-229620, mo-420574, mo-372469, mo-312627, mo-405068, mo-298511, mo-286138, mo-168721, mo-199898, mo-501062, mo-307176, mo-508213, mo-470850, mo-79322, mo-44799, mo-431639, mo-189196, mo-248612, mo-201374, mo-314180, mo-231938, mo-226852, mo-415945, mo-419454, mo-143308, mo-282404, mo-301063, mo-388726, mo-312145, mo-409105, mo-243099, mo-495186, mo-91959, mo-444294
+- `reported_solved_elsewhere`: mo-475391, mo-343532, mo-298479, mo-255880, oeis-a373487, oeis-a081278, oeis-a173239, oeis-a260160, mo-325756, mo-272369, mo-421132, mo-504267, mo-53952
+- `statement_under_review`: oeis-a389614, oeis-a216714, mse-3626640, mse-4782732, mse-698138, mo-435725, mse-2271294, mse-122690, mse-4781908, mo-369735
