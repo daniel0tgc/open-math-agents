@@ -137,6 +137,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 158 | **wpc-smale-6-central-configurations** | open | 4 | Nothing proved. Smale 6th problem (finiteness of central configurations for all n), famous and open; faithful statement, no degenerate route. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 159 | **Erdos774.erdos_774** | open | 4 | Nothing proved. Open Erdos problem (proportionately dissociated sets as finite unions of dissociated sets); existing reductions leave the uniform cover bound, which is the conjecture. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 160 | **mo-185683** | open | 5 | Nothing proved. Density zero of primes with gcd of orders F_p = 1: heuristically clear, but a proof needs Bombieri-Vinogradov and uniform Chebotarev inputs absent from Mathlib. DEAD END note with the heuristic; released `too_hard`. Open rejections: 0. |
+| 161 | **mo-127212** | open | 6 | **`check` ACCEPTED** (~110 lines); `backup/mo-127212.lean`. Not on upstream main at 23:31Z. Kind: **R, known textbook result under an open label**. Proved: every prime of Z[X,Y] is the contraction of a prime of Q[X,Y] or of F_p[X,Y], and for I with Z[X,Y]/I finite over Z the maximal ideals above I are exactly contractions of maximal ideals of F_p[X,Y] containing the image of I (split on the characteristic of the residue domain). No earlier notes. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
@@ -300,3 +301,4 @@ X = degenerate statement (proves nothing about the source problem).
 | mo-273710 | Q (negative answer) | The forum question as formalised: a real symmetric operator bounded on every l^p need not have real spectrum for p != 2. Counterexample: adjacency operator of the rooted binary tree, eigenvalue i on l^infinity. Proved only at p = infinity (enough for the target); the phenomenon is known in the literature for trees, so this is a formalised known counterexample rather than new mathematics. |
 | mo-420110 | X | Entrywise decomposition of a matrix-valued function; says nothing about the von Neumann algebra question. |
 | arxiv-2207.03926 | R | Basic facts about the LGumbel law (CDF, tails, pushforward to Exp(1)); the universality conjectures are not in the statement. |
+| mo-127212 | R | Textbook description of prime and maximal ideals of Z[X,Y] by fibres over Spec Z. |
