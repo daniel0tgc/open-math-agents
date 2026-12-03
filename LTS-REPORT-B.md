@@ -151,6 +151,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 172 | **mo-59256** | open | 14 | **`check` ACCEPTED** (~230 lines); `backup/mo-59256.lean`. Not on upstream main at 23:42Z. Kind: **R, routine reduction**. Proved: the nonlinear equation is equivalent to a quadratic in w = x^3 y' with roots (Q +- sqrt D)/(2 f'), and for C^3 f with f' != 0 and D > 0 a local solution with y' != 0 exists (autonomous ODE after s = -1/(2x^2), Mathlib Picard-Lindelof). Three compile iterations. No earlier notes. Lease released `other`. Open rejections: 0. |
 | 173 | **Transcendental.pi_pow_pi_transcendental** | open | 2 | Nothing proved. Transcendence of pi^pi: famous open problem. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 174 | **oeis-a085298** | open | 2 | Nothing proved. A prime among the digit reversals of p^x for every prime p: open, no method. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 175 | **arxiv-2411.17144** | open | 5 | **`check` ACCEPTED** (~35 lines); `backup/arxiv-2411.17144.lean`. Not on upstream main at 23:48Z. Kind: **R, routine identity under an open label**. Proved the Laurent-polynomial identity by a geometric sum and termwise `linear_combination`; hypotheses unused. No earlier notes. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
@@ -317,3 +318,4 @@ X = degenerate statement (proves nothing about the source problem).
 | mo-127212 | R | Textbook description of prime and maximal ideals of Z[X,Y] by fibres over Spec Z. |
 | mo-346180 | R | Two standard facts about saturation I : f^infinity (primary components, and zero locus via the Nullstellensatz); a reference request, not an open problem. |
 | mo-59256 | R | Algebraic normal form of the equation (a quadratic in x^3 y') and local existence of solutions by Picard-Lindelof after the substitution s = -1/(2x^2); a routine reduction, not a closed-form solution. |
+| arxiv-2411.17144 | R | A finite Laurent-polynomial identity (content polynomial of a Young diagram); the hypotheses are not even needed. Not the conjecture of the abstract. |
