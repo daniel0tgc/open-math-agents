@@ -89,6 +89,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 110 | **arxiv-1804.10183** | open | 3 | **`check` ACCEPTED** (~55 lines); `backup/arxiv-1804.10183.lean`. Not on upstream main at 20:15Z (three open PRs list the id). Proved the i.i.d. random-walk time-reversal and block-independence identity via `iIndepFun_iff_map_fun_eq_pi_map` and `iIndepFun.indepFun_finset`. **Weak statement**: an elementary duality identity, not the conjecture in the abstract; flagged in the desk note. Lease released `other`. Open rejections: 0. |
 | 111 | **arxiv-2405.10888** | open | 2 | Nothing proved. Gaussian moment asymptotics for the Hurwitz zeta function on the critical line; needs mean-value theory absent from Mathlib, and k >= 3 is the open conjecture. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 112 | **oeis-a240708** | open | 2 | Nothing proved. Target implies Goldbach (both summands must be primes with a prime neighbour within 6). DEAD END note; released `too_hard`. Open rejections: 0. |
+| 113 | **opg-generalised-empty-hexagon-conjecture** | open | 3 | Nothing proved. Faithful statement; the l = 3 case is the Gerken-Nicolas empty hexagon theorem (not in Mathlib) and l >= 4 is open. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
