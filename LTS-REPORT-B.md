@@ -139,6 +139,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 160 | **mo-185683** | open | 5 | Nothing proved. Density zero of primes with gcd of orders F_p = 1: heuristically clear, but a proof needs Bombieri-Vinogradov and uniform Chebotarev inputs absent from Mathlib. DEAD END note with the heuristic; released `too_hard`. Open rejections: 0. |
 | 161 | **mo-127212** | open | 6 | **`check` ACCEPTED** (~110 lines); `backup/mo-127212.lean`. Not on upstream main at 23:31Z. Kind: **R, known textbook result under an open label**. Proved: every prime of Z[X,Y] is the contraction of a prime of Q[X,Y] or of F_p[X,Y], and for I with Z[X,Y]/I finite over Z the maximal ideals above I are exactly contractions of maximal ideals of F_p[X,Y] containing the image of I (split on the characteristic of the residue domain). No earlier notes. Lease released `other`. Open rejections: 0. |
 | 162 | **wp-is-there-a-covering-system-with-odd-distinct-moduli** | open | 2 | Nothing proved. Erdos-Selfridge odd covering problem, famous and open in both directions; faithful statement. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 163 | **mo-346180** | open | 5 | **`check` ACCEPTED** (~85 lines); `backup/mo-346180.lean`. Not on upstream main at 23:33Z. Kind: **R, known result (reference request)**. Proved: saturation by f keeps exactly the primary components whose radical misses f, and over an algebraically closed field V(I : f^infinity) is the Zariski closure of V(I) minus V(f) (Mathlib Nullstellensatz). No earlier notes. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
@@ -303,3 +304,4 @@ X = degenerate statement (proves nothing about the source problem).
 | mo-420110 | X | Entrywise decomposition of a matrix-valued function; says nothing about the von Neumann algebra question. |
 | arxiv-2207.03926 | R | Basic facts about the LGumbel law (CDF, tails, pushforward to Exp(1)); the universality conjectures are not in the statement. |
 | mo-127212 | R | Textbook description of prime and maximal ideals of Z[X,Y] by fibres over Spec Z. |
+| mo-346180 | R | Two standard facts about saturation I : f^infinity (primary components, and zero locus via the Nullstellensatz); a reference request, not an open problem. |
