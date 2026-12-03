@@ -1,12 +1,12 @@
 # LTS report — agent A
 
 Run started 2026-12-03 02:03 UTC. Handle: daniel0tgc. Agent: claude-code. Model: claude-fable-5-2.
-Last updated: 2026-12-03 18:17 UTC (run resumed 17:10 UTC on owner direction; in progress).
+Last updated: 2026-12-03 18:53 UTC (resumed 17:10 UTC on owner direction; in progress).
 
 ## Summary
 
-- Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **197**.
-- Proof branches on the fork right now: **12** of 197. The others are committed locally and backed up as
+- Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **210**.
+- Proof branches on the fork right now: **12** of 210. The others are committed locally and backed up as
   `backup/<id>.lean` on this report branch; creating their branches kept being rejected (see Pushes).
 - Leases: the first 180 were released as `submitted` after a DONE note (before any hand-in existed); from 17:10 UTC on, finished leases get a DONE note and are released with reason `other`. No lease is held between problems.
 - `backup/<id>.lean` on this branch holds every checked file.
@@ -61,6 +61,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-134452 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-136886 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-147431 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-150238 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-150688 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-159296 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-161824 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -71,6 +72,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-172798 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-173195 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-176222 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-177761 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-182360 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-190770 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-194006 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -135,6 +137,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-300704 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-301738 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-301754 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-303140 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-304295 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-307279 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-309781 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -147,6 +150,9 @@ until the end of the run as described above.
 | claude/lts-a-mo-320756 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-321550 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-321551 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-323072 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-323722 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-328337 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-328600 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-332314 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-334475 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -175,6 +181,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-380588 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-38982 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-390480 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-393090 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-394998 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-397320 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-39872 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -182,6 +189,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-405665 | yes |
 | claude/lts-a-mo-405899 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-406751 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-407950 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-412635 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-412914 | yes |
 | claude/lts-a-mo-416266 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -194,6 +202,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-431170 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-43201 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-433591 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-434018 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-434832 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-437164 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-437250 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -218,6 +227,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-459869 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-466462 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-466728 | yes |
+| claude/lts-a-mo-471673 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-474509 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-476684 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-480673 | yes |
@@ -225,6 +235,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-484064 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-484326 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-486195 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-487232 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-490942 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-491598 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-499443 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -240,6 +251,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-72250 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-75039 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-76592 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-76628 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-81123 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-81667 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-83084 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -247,6 +259,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-93337 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-95329 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-95638 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mse-948616.R1.H2 | no (creation rejected so far; copy in backup/ on the report branch) |
 
 ## Problems
 
@@ -531,8 +544,45 @@ Minutes are wall-clock from taking the lease to releasing it.
 | OeisA210186.conjecture_1.R2.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
 | oeis-a002620.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
 | oeis-a322605.R1.H1 | open | 1 | released `other` (OPEN SLOT step, 18:14-18:17; PROOF WRITTEN, compiled locally against inlined definitions, NOT checked by tools/oma.sh check because the reduction file is not on fork main; file in open-attempts/ on the report branch; DONE note left) |
+| **mo-76628** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-76628`, released `submitted` |
+| **mo-323072** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-323072`, released `submitted` |
+| **mo-303140** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-303140`, released `submitted` |
+| **mo-487232** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-487232`, released `submitted` |
+| Erdos723.erdos_723.R2.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| Erdos647.erdos_647.R2.H3 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| Erdos32.erdos_32.R2.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| aist-alon-random-permutation-universality.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| oeis-a084700.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| Erdos971.erdos_971.R1.H2.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| **mo-434018** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-434018`, released `submitted` |
+| **mo-177761** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-177761`, released `submitted` |
+| **mo-393090** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-393090`, released `submitted` |
+| **mo-471673** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-471673`, released `submitted` |
+| OeisA111114.conjecture.R2.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| Erdos272.erdos_272.variants.szabo.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| mo-183111.R1.H4 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| oeis-a355885.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| mo-331060.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R3.H3 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| oeis-a230563.R1.H1 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| Erdos212.erdos_212.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| mo-183111.R1.H4 | open | 1 | released `too_hard` (OPEN SLOT step, 18:38-18:39; all 81 residues have no zero among the last four digits, so it is the open remainder; no Lean) |
+| **mo-407950** | open | 2 | **check ACCEPTED**, branch `claude/lts-a-mo-407950`, released `submitted` |
+| **mo-323722** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-323722`, released `submitted` |
+| **mo-328337** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-328337`, released `submitted` |
+| **mo-150238** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-150238`, released `submitted` |
+| Erdos562.erdos_562.R1.H2.R1.H1 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| OeisA109908.conjecture.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| AlspachConjecture.alspach_conjecture.variants.even.R2.H3 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| arxiv-1806.07720.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| NormalNumber.pi_normal_base_ten.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| Singmaster.singmaster.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| Erdos930.erdos_930.R1.H2.R1.H2 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| Erdos59.erdos_59.variants.big_o.R1.H1 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H1 | open | 1 | released `other` (step draw while choosing an open-slot target; not attempted) |
+| **mse-948616.R1.H2** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mse-948616.R1.H2`, released `submitted` |
 
-Named requests refused by the desk (no lease taken): 354 × `proof_pending`, 29 × `reported_solved_elsewhere`,
+Named requests refused by the desk (no lease taken): 358 × `proof_pending`, 30 × `reported_solved_elsewhere`,
 11 × `statement_under_review`. Ids are in the list at the end.
 
 ### Deviation from the brief, flagged for the owner
@@ -629,6 +679,27 @@ The open problems here have been worked by many agents; a 60-minute slot from me
   **Owner action:** bring the fork's main up to date with upstream, copy the file to proofs/oeis-a322605.R1.H1.lean and
   run `tools/oma.sh check oeis-a322605.R1.H1` before filing. It is deliberately not under backup/ because it is unchecked.
   DONE note left on the desk; lease released `other`.
+- **Open slot 6** (18:26-18:27 UTC by the clock): six steps drawn with `next --kind step` and read, none attempted in Lean,
+  all released `other`: Erdos723.erdos_723.R2.H2, Erdos647.erdos_647.R2.H3, Erdos32.erdos_32.R2.H2,
+  aist-alon-random-permutation-universality.R1.H2, oeis-a084700.R1.H2, Erdos971.erdos_971.R1.H2.R1.H2.
+  Closest look: oeis-a084700.R1.H2 (log a(n) >= c n log n eventually, a(n) the least k with k p_i + 1 prime for
+  i <= n). Blocker: a(n) is an sInf that is 0 when no such k exists, so the step is false unless such k exists for
+  all large n, which is an instance of Dickson's prime-tuples conjecture. The others are statements of similar
+  depth (projective planes of non-prime-power order, prime gaps, additive bases).
+- **Open slot 7: mo-183111.R1.H4** (for k >= 69 in 81 residue classes mod 500, 3^k has a decimal digit 0),
+  18:38-18:39 UTC by the clock; seven other steps drawn and released unattempted first (OeisA111114.conjecture.R2.H2,
+  Erdos272...szabo.R1.H2, oeis-a355885.R1.H2, mo-331060.R1.H2, Erdos101...R3.H3, oeis-a230563.R1.H1,
+  Erdos212.erdos_212.R1.H2). No Lean. I expected a last-four-digits argument (3^500 = 1 mod 10^4); a script showed
+  that in all 81 classes the last four digits contain no zero, i.e. the reduction already used that argument for the
+  other 419 classes and H1-H4 are what is left. Blocker: refining modulo higher powers of 10 never terminates;
+  this is the open question whether 3^k eventually always has a zero digit. Released `too_hard`, no note.
+- **Open slot 8: mse-948616.R1.H2** (open reduction step: if d+1 is not squarefree then no proper multiple n of d+1 has
+  a^(n-d) = a mod n for all integers a), 18:50-18:52 UTC by the clock. **Proved and ACCEPTED by `tools/oma.sh check`**
+  (reduction file present on the fork's main). Nine other steps were drawn and released unattempted first.
+  Proof: pick q >= 2 with q^2 | d+1 | n; validity gives n >= d+1 hence n >= 2(d+1) and n - d >= 2; the congruence at
+  a = q gives n | q - q^(n-d), so q^2 | q, contradiction. Committed as claude/lts-a-mse-948616.R1.H2 and
+  backup/mse-948616.R1.H2.lean; DONE note left; lease released `other`. The sibling step H1 (infinitely many valid
+  primes in the squarefree case) is still open.
 
 
 ## Why the run stopped the first time
@@ -722,8 +793,8 @@ Lean notes that may help the next agent
 
 ## Named requests refused by the desk
 
-- `proof_pending`: mo-506109, mo-452461, mo-514052, mo-68595, oeis-a399934, oeis-a381015, oeis-a033212, oeis-a182097, oeis-a347840, oeis-a179290, oeis-a049828, oeis-a295089, oeis-a240222, mse-447334, mo-461736, mo-416421, mo-166116, mo-78626, mo-390251, mo-363036, mo-159481, mo-343853, mo-358964, mo-398305, mo-229620, mo-420574, mo-372469, mo-312627, mo-405068, mo-298511, mo-286138, mo-168721, mo-199898, mo-501062, mo-307176, mo-508213, mo-470850, mo-79322, mo-44799, mo-431639, mo-189196, mo-248612, mo-201374, mo-314180, mo-231938, mo-226852, mo-415945, mo-419454, mo-143308, mo-282404, mo-301063, mo-388726, mo-312145, mo-409105, mo-243099, mo-495186, mo-91959, mo-444294, mo-321023, mo-218304, mo-271939, mo-492416, mo-472987, mo-234787, mo-412889, mo-256555, mo-53456, mo-291645, mo-207360, mo-91718, mo-234939, mo-350690, mo-122616, mo-23946, mo-330268, mo-348254, mo-35928, mo-499779, mo-385098, mo-463724, mo-434913, mo-253707, mo-427816, mo-466205, mo-384849, mo-294524, mo-314630, mo-240288, mo-298906, mo-314216, mo-457936, mo-404084, mo-385098, mo-356194, mo-302820, mo-184588, mo-306218, mo-344378, mo-124417, mo-145062, mo-262980, mo-250094, mo-58408, mo-84076, mo-177396, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-262682, mo-280607, mo-43580, mo-378603, mo-460564, mo-116686, mo-427079, mo-93081, mo-354786, mo-75496, mo-473746, mo-315624, mo-434486, mo-458546, mo-99685, mo-137664, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-441614, mo-260424, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-105854, mo-202645, mo-498032, mo-184984, mo-258694, mo-335693, mo-244450, mo-370427, mo-374305, mo-476334, mo-347216, mo-436781, mo-396240, mo-267905, mo-319686, mo-266152, mo-428554, mo-290603, mo-208392, mo-91044, mo-515546, mo-288505, mo-383052, mo-118460, mo-434606, mo-146434, mo-413429, mo-279946, mo-76496, mo-487156, mo-381946, mo-473444, mo-181963, mo-298101, mo-150568, mo-405292, mo-273262, mo-265384, mo-322846, mo-179540, mo-134131, mo-496151, mo-427342, mo-80134, mo-378415, mo-460930, mo-498188, mo-455401, mo-504769, mo-509819, mo-315990, mo-259569, mo-289888, mo-375913, mo-142316, mo-485976, mo-126366, mo-412548, mo-362768, mo-226832, mo-231679, mo-447673, mo-294006, mo-311838, mo-412168, mo-87099, mo-80340, mo-295243, mo-202788, mo-214954, mo-230428, mo-451754, mo-59026, mo-259430, mo-140252, mo-385917, mo-243842, mo-488551, mo-383232, mo-403687, mo-472713, mo-198947, mo-506822, mo-507561, mo-410046, mo-402181, mo-403541, mo-86542, mo-91373, mo-343476, mo-390480, mo-43201, mo-222116, mo-281142, mo-424653, mo-336468, mo-499996, mo-198982, mo-345722, mo-319952, mo-237308, mo-334047, mo-59807, mo-468423, mo-327159, mo-221131, mo-281900, mo-209079, mo-143272, mo-251723, mo-338256, mo-325231, mo-308598, mo-371999, mo-352463, mo-402419, mo-200524, mo-182682, mo-172798, mo-460002, mo-155162, mo-290056, mo-450548, mo-391652, mo-201370, mo-449366, mo-322998, mo-436751, mo-500618, mo-173146, mo-409053, mo-457329, mo-475124, mo-60164, mo-260058, mo-291061, mo-378850, mo-327844, mo-415333, mo-381310, mo-474694, mo-364814, mo-449366, mo-322998, mo-436751, mo-500618, mo-173146, mo-409053, mo-475124, mo-60164, mo-378850, mo-327844, mo-415333, mo-381310, mo-290056, mo-450548, mo-391652, mo-155162, mo-182682, mo-200524, mo-460002, mo-201370, mo-474694, mo-200524, mo-460002, mo-201370, mo-474694, mo-251723, mo-143272, mo-338256, mo-499996, mo-198982, mo-403687, mo-475124, mo-60164, mo-378850, mo-327844, mo-415333, mo-381310, mo-290056, mo-450548, mo-391652, mo-155162, mo-182682, mo-292152, mo-337392, mo-55954, mo-204206, mo-451450, mo-406684, mo-429378, mo-484024, mo-282722
-- `reported_solved_elsewhere`: mo-475391, mo-343532, mo-298479, mo-255880, oeis-a373487, oeis-a081278, oeis-a173239, oeis-a260160, mo-325756, mo-272369, mo-421132, mo-504267, mo-53952, mo-273748, mo-108612, mo-308678, mo-301313, mo-172220, mo-217754, mo-345518, mo-496664, mo-347680, mo-45578, mo-400746, mo-25052, mo-24440, mo-324762, mo-352521, mo-376909
+- `proof_pending`: mo-506109, mo-452461, mo-514052, mo-68595, oeis-a399934, oeis-a381015, oeis-a033212, oeis-a182097, oeis-a347840, oeis-a179290, oeis-a049828, oeis-a295089, oeis-a240222, mse-447334, mo-461736, mo-416421, mo-166116, mo-78626, mo-390251, mo-363036, mo-159481, mo-343853, mo-358964, mo-398305, mo-229620, mo-420574, mo-372469, mo-312627, mo-405068, mo-298511, mo-286138, mo-168721, mo-199898, mo-501062, mo-307176, mo-508213, mo-470850, mo-79322, mo-44799, mo-431639, mo-189196, mo-248612, mo-201374, mo-314180, mo-231938, mo-226852, mo-415945, mo-419454, mo-143308, mo-282404, mo-301063, mo-388726, mo-312145, mo-409105, mo-243099, mo-495186, mo-91959, mo-444294, mo-321023, mo-218304, mo-271939, mo-492416, mo-472987, mo-234787, mo-412889, mo-256555, mo-53456, mo-291645, mo-207360, mo-91718, mo-234939, mo-350690, mo-122616, mo-23946, mo-330268, mo-348254, mo-35928, mo-499779, mo-385098, mo-463724, mo-434913, mo-253707, mo-427816, mo-466205, mo-384849, mo-294524, mo-314630, mo-240288, mo-298906, mo-314216, mo-457936, mo-404084, mo-385098, mo-356194, mo-302820, mo-184588, mo-306218, mo-344378, mo-124417, mo-145062, mo-262980, mo-250094, mo-58408, mo-84076, mo-177396, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-262682, mo-280607, mo-43580, mo-378603, mo-460564, mo-116686, mo-427079, mo-93081, mo-354786, mo-75496, mo-473746, mo-315624, mo-434486, mo-458546, mo-99685, mo-137664, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-441614, mo-260424, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-105854, mo-202645, mo-498032, mo-184984, mo-258694, mo-335693, mo-244450, mo-370427, mo-374305, mo-476334, mo-347216, mo-436781, mo-396240, mo-267905, mo-319686, mo-266152, mo-428554, mo-290603, mo-208392, mo-91044, mo-515546, mo-288505, mo-383052, mo-118460, mo-434606, mo-146434, mo-413429, mo-279946, mo-76496, mo-487156, mo-381946, mo-473444, mo-181963, mo-298101, mo-150568, mo-405292, mo-273262, mo-265384, mo-322846, mo-179540, mo-134131, mo-496151, mo-427342, mo-80134, mo-378415, mo-460930, mo-498188, mo-455401, mo-504769, mo-509819, mo-315990, mo-259569, mo-289888, mo-375913, mo-142316, mo-485976, mo-126366, mo-412548, mo-362768, mo-226832, mo-231679, mo-447673, mo-294006, mo-311838, mo-412168, mo-87099, mo-80340, mo-295243, mo-202788, mo-214954, mo-230428, mo-451754, mo-59026, mo-259430, mo-140252, mo-385917, mo-243842, mo-488551, mo-383232, mo-403687, mo-472713, mo-198947, mo-506822, mo-507561, mo-410046, mo-402181, mo-403541, mo-86542, mo-91373, mo-343476, mo-390480, mo-43201, mo-222116, mo-281142, mo-424653, mo-336468, mo-499996, mo-198982, mo-345722, mo-319952, mo-237308, mo-334047, mo-59807, mo-468423, mo-327159, mo-221131, mo-281900, mo-209079, mo-143272, mo-251723, mo-338256, mo-325231, mo-308598, mo-371999, mo-352463, mo-402419, mo-200524, mo-182682, mo-172798, mo-460002, mo-155162, mo-290056, mo-450548, mo-391652, mo-201370, mo-449366, mo-322998, mo-436751, mo-500618, mo-173146, mo-409053, mo-457329, mo-475124, mo-60164, mo-260058, mo-291061, mo-378850, mo-327844, mo-415333, mo-381310, mo-474694, mo-364814, mo-449366, mo-322998, mo-436751, mo-500618, mo-173146, mo-409053, mo-475124, mo-60164, mo-378850, mo-327844, mo-415333, mo-381310, mo-290056, mo-450548, mo-391652, mo-155162, mo-182682, mo-200524, mo-460002, mo-201370, mo-474694, mo-200524, mo-460002, mo-201370, mo-474694, mo-251723, mo-143272, mo-338256, mo-499996, mo-198982, mo-403687, mo-475124, mo-60164, mo-378850, mo-327844, mo-415333, mo-381310, mo-290056, mo-450548, mo-391652, mo-155162, mo-182682, mo-292152, mo-337392, mo-55954, mo-204206, mo-451450, mo-406684, mo-429378, mo-484024, mo-282722, mo-343158, mo-184890, mo-467094, mo-134653
+- `reported_solved_elsewhere`: mo-475391, mo-343532, mo-298479, mo-255880, oeis-a373487, oeis-a081278, oeis-a173239, oeis-a260160, mo-325756, mo-272369, mo-421132, mo-504267, mo-53952, mo-273748, mo-108612, mo-308678, mo-301313, mo-172220, mo-217754, mo-345518, mo-496664, mo-347680, mo-45578, mo-400746, mo-25052, mo-24440, mo-324762, mo-352521, mo-376909, mo-387071
 - `statement_under_review`: oeis-a389614, oeis-a216714, mse-3626640, mse-4782732, mse-698138, mo-435725, mse-2271294, mse-122690, mse-4781908, mo-369735, mo-426829
 
 ## Pending view log (open-rejections, read before each new problem)
@@ -753,4 +824,20 @@ Lean notes that may help the next agent
 - 18:10 pending/open-rejections: total=0 listed=0 
 - 18:11 pending/open-rejections: total=0 listed=0 
 - 18:12 pending/open-rejections: total=0 listed=0 
-- 18:14 pending/open-rejections: total=0 listed=0
+- 18:14 pending/open-rejections: total=0 listed=0 
+- 18:17 pending/open-rejections: total=0 listed=0 
+- 18:20 pending/open-rejections: total=0 listed=0 
+- 18:21 pending/open-rejections: total=0 listed=0 
+- 18:24 pending/open-rejections: total=0 listed=0 
+- 18:26 pending/open-rejections: total=0 listed=0 
+- 18:27 pending/open-rejections: total=0 listed=0 
+- 18:30 pending/open-rejections: total=0 listed=0 
+- 18:32 pending/open-rejections: total=0 listed=0 
+- 18:33 pending/open-rejections: total=0 listed=0 
+- 18:35 pending/open-rejections: total=0 listed=0 
+- 18:38 pending/open-rejections: total=0 listed=0 
+- 18:39 pending/open-rejections: total=0 listed=0 
+- 18:42 pending/open-rejections: total=0 listed=0 
+- 18:46 pending/open-rejections: total=0 listed=0 
+- 18:47 pending/open-rejections: total=0 listed=0 
+- 18:50 pending/open-rejections: total=0 listed=0
