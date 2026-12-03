@@ -1,12 +1,12 @@
 # LTS report — agent A
 
 Run started 2026-12-03 02:03 UTC. Handle: daniel0tgc. Agent: claude-code. Model: claude-fable-5-2.
-Last updated: 2026-12-03 23:30 UTC (running; update at 23:30 UTC; 262 checked files under backup/ (local commits; GitHub pushes failing since about 22:55 UTC, retried on every problem)).
+Last updated: 2026-12-03 23:55 UTC (running; update at 23:55 UTC; 272 checked files under backup/; GitHub pushes intermittently failing, retried on every problem).
 
 ## Summary
 
-- Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **262**.
-- Proof branches on the fork right now: **12** of 262. The others are committed locally and backed up as
+- Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **272**.
+- Proof branches on the fork right now: **12** of 272. The others are committed locally and backed up as
   `backup/<id>.lean` on this report branch; creating their branches kept being rejected (see Pushes).
 - Leases: the first 180 were released as `submitted` after a DONE note (before any hand-in existed); from 17:10 UTC on, finished leases get a DONE note and are released with reason `other`. No lease is held between problems.
 - `backup/<id>.lean` on this branch holds every checked file.
@@ -50,6 +50,9 @@ until the end of the run as described above.
 | branch | on the fork |
 |---|---|
 | claude/lts-report-a | yes (updates accepted at once) |
+| claude/lts-a-Bugeaud01.waldschmidt.R1.H1.R1.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-Erdos564.erdos_564.R1.H1.R3.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-Erdos711.erdos_711.parts.i.R3.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-Erdos854.erdos_854.parts.ii.R2.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-Green21.green_21.R2.H3 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-Green43.green_43.R2.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -117,6 +120,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-23867 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-240464 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-242304 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-243756 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-247468 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-248806 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-251895 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -153,6 +157,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-291754.R1.H2 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-29586 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-297397 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-299522 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-300704 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-301738 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-301754 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -182,6 +187,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-343379 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-348003 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-349386 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-350448.R2.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-350566 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-351608 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-351734 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -228,6 +234,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-412635 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-412914 | yes |
 | claude/lts-a-mo-416266 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-416719 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-418802 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-419680 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-423906 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -267,6 +274,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-457329 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-458817 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-459869 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-461904 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-466462 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-466728 | yes |
 | claude/lts-a-mo-469808 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -280,6 +288,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-484064 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-484326 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-486195 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-486512 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-487232 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-490942 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-491598 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -309,6 +318,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-95638 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mse-948616.R1.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mse-948616.R1.H2 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-oeis-a069581.R1.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-oeis-a236192.R1.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-oeis-a278560.R1.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-oeis-a282318.R1.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -697,8 +707,19 @@ Minutes are wall-clock from taking the lease to releasing it.
 | **mo-378402** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-378402`, released `submitted` |
 | **Green43.green_43.R2.H1** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-Green43.green_43.R2.H1`, released `submitted` |
 | **mo-179414** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-179414`, released `submitted` |
+| **mo-299522** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-299522`, released `submitted` |
+| **mo-461904** | open | 5 | **check ACCEPTED**, branch `claude/lts-a-mo-461904`, released `submitted` |
+| **Erdos564.erdos_564.R1.H1.R3.H1** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-Erdos564.erdos_564.R1.H1.R3.H1`, released `submitted` |
+| mo-375295 | open | 1 | released `too_hard` (equivalent to the 3x3 magic square of squares problem; DEAD END note left) |
+| **mo-486512** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-486512`, released `submitted` |
+| **Bugeaud01.waldschmidt.R1.H1.R1.H1** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-Bugeaud01.waldschmidt.R1.H1.R1.H1`, released `submitted` |
+| **oeis-a069581.R1.H1** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-oeis-a069581.R1.H1`, released `submitted` |
+| **mo-243756** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-243756`, released `submitted` |
+| **mo-350448.R2.H1** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-350448.R2.H1`, released `submitted` |
+| **Erdos711.erdos_711.parts.i.R3.H1** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-Erdos711.erdos_711.parts.i.R3.H1`, released `submitted` |
+| **mo-416719** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-416719`, released `submitted` |
 
-Named requests refused by the desk (no lease taken): 377 × `proof_pending`, 34 × `reported_solved_elsewhere`,
+Named requests refused by the desk (no lease taken): 379 × `proof_pending`, 34 × `reported_solved_elsewhere`,
 11 × `statement_under_review`. Ids are in the list at the end.
 
 ### Deviation from the brief, flagged for the owner
@@ -946,6 +967,46 @@ The open problems here have been worked by many agents; a 60-minute slot from me
   found no argument for that. EllipticCurveRank...R2.H1 is the Mordell-Weil theorem over Q, known but not in Mathlib.
   oeis-a002110.R1.H2.R1.H1 is a finite check but its reduction file is not on the fork's main, so the checker would
   refuse it.
+- **Open slot 21** (23:31-23:34 UTC by the clock, 3 minutes): nine steps drawn and read, none attempted in Lean, all
+  released `other` (OeisA11545.conjecture2.R1.H2, Erdos1030.erdos_1030.R2.H1, oeis-a350072.R1.H3, Erdos1052...R2.H2,
+  Erdos713.erdos_713.parts.i.R4.H2, opg-hamiltonicity-of-cayley-graphs.R1.H2, Erdos50.erdos_50.R2.H1.R1.H1,
+  OeisA2426.conjecture.R1.H2.R2.H1, oeis-a262526.R1.H1). Paper note on OeisA11545.conjecture2.R1.H2: with
+  theta = m j - pi m^2 in (1.0471975, 1.0471976), j arctan(1/m) = pi + (theta - pi/3)/m^2 + O(m^-4), and
+  pi/3 = 1.04719755..., so the hypothesis window straddles the sign change: the step does not follow from its stated
+  bounds alone (it would need digits of pi near position 2n). oeis-a262526.R1.H1 is a finite check whose reduction file
+  is not on the fork's main, so the checker would refuse it.
+- **Open slot 22** (23:37-23:40 UTC by the clock, 3 minutes): nine steps drawn and read; eight released `other`
+  unattempted (oeis-a245396.R1.H1, wp-bass-quillen-conjecture.R1.H1.R1.H1, Erdos11...finite_bound2.R1.H2,
+  Erdos396...R2.H2, Erdos642.erdos_642.R2.H2, oeis-a261671.R1.H3, mo-507809.R1.H2, oeis-a060264.R1.H1).
+  **Proved and officially checked: Erdos564.erdos_564.R1.H1.R3.H1**, monotonicity of the 3-colour, 3-uniform Ramsey
+  property in the size of the ground set (pull the colouring back along Fin m -> Fin n, push the homogeneous set
+  forward). Honest kind: a routine lemma inside a reduction of an open Erdos problem; no open content.
+- **Open slot 23** (23:40-23:42 UTC by the clock, 2 minutes): mo-375295, drawn as a named statement, is a genuinely
+  open problem: a hypotenuse c with four leg pairs whose products satisfy P1+P2=P3, P3+P2=P4 yields a 3x3 magic square
+  of nine squares centred at c^2 (the products are X, Y, X+Y, X+2Y and c^2 +- 2ab = (a +- b)^2). Lemmas proved: none.
+  Own search: all c < 40000 with at least three prime factors = 1 mod 4, no witness (earlier desk notes report
+  exhaustive searches to 2*10^7 and literature bounds far beyond). Blocker: this is the magic-square-of-squares
+  problem. DEAD END note left, released `too_hard`.
+- **Open slot 24** (23:42-23:48 UTC by the clock, 6 minutes): nine steps drawn and read; seven released `other`
+  unattempted (Erdos1052...R2.H3, BeaverMathOlympiad...antihydra.variants.set.R2.H2, Erdos128.erdos_128.R1.H2.R1.H1,
+  OeisA219023.conjecture_4.R1.H2, oeis-a325116.R1.H2, Andrica...ferreira_large_n.R2.H2, mo-509919.R1.H1).
+  Two proved and officially checked. **Bugeaud01.waldschmidt.R1.H1.R1.H1**: bridge from 1 < n^k * ||e^n|| to
+  n^(-c) < ||e^n|| with c = k; routine, the open content is the sibling H2.
+  **oeis-a069581.R1.H1**: for the odd greedy algorithm on m/n (n odd), if it reaches 0 after exactly k steps then
+  m is odd iff k is odd. Lemmas: (1) for odd B the reduced fraction A/B has odd denominator and numerator of the
+  parity of A; (2) one greedy step q -> q - 1/x (x odd) keeps the denominator odd and flips the parity of the
+  numerator; induction over the k steps. Honest kind: the elementary half of an open problem; termination (H2) is the
+  open odd-greedy conjecture and is untouched.
+- **Open slot 25** (23:48-23:55 UTC by the clock, 7 minutes): nine steps drawn and read; seven released `other`
+  unattempted (opg-behzads-conjecture.R1.H2, HardyLittlewood...R2.H2.R2.H2, mo-338377.R1.H2,
+  JugglerConjecture.juggler_conjecture.R2.H2, Erdos1088.erdos_1088.R1.H1, Erdos92.erdos_92.variants.weak.R1.H1,
+  oeis-a394957.R1.H2). Two proved and officially checked, both bridge lemmas with no open content:
+  **mo-350448.R2.H1** (|G| <= a^2 Sid^2 and Sid^2 <= b^2 |G| give 1/a <= Sid/sqrt|G| <= b) and
+  **Erdos711.erdos_711.parts.i.R3.H1** (from "for every j, eventually L^j <= n^(j+1)" to L <= n^(1+o(1)) by a
+  diagonal choice: j(n) = the largest j <= n whose threshold is at most n, error n = 1/j(n)).
+  Checker lesson: an auxiliary `have` of the shape `exists N, 1 <= j -> ...` made the Mathlib style linter
+  `linter.style.existsImplication` throw, and the checker reports a thrown linter as a compile error with no position
+  in its short output (the position is only in .oma/verdict.json); rephrasing as a disjunction fixed it.
 
 
 ## Why the run stopped the first time
@@ -1039,7 +1100,7 @@ Lean notes that may help the next agent
 
 ## Named requests refused by the desk
 
-- `proof_pending`: mo-506109, mo-452461, mo-514052, mo-68595, oeis-a399934, oeis-a381015, oeis-a033212, oeis-a182097, oeis-a347840, oeis-a179290, oeis-a049828, oeis-a295089, oeis-a240222, mse-447334, mo-461736, mo-416421, mo-166116, mo-78626, mo-390251, mo-363036, mo-159481, mo-343853, mo-358964, mo-398305, mo-229620, mo-420574, mo-372469, mo-312627, mo-405068, mo-298511, mo-286138, mo-168721, mo-199898, mo-501062, mo-307176, mo-508213, mo-470850, mo-79322, mo-44799, mo-431639, mo-189196, mo-248612, mo-201374, mo-314180, mo-231938, mo-226852, mo-415945, mo-419454, mo-143308, mo-282404, mo-301063, mo-388726, mo-312145, mo-409105, mo-243099, mo-495186, mo-91959, mo-444294, mo-321023, mo-218304, mo-271939, mo-492416, mo-472987, mo-234787, mo-412889, mo-256555, mo-53456, mo-291645, mo-207360, mo-91718, mo-234939, mo-350690, mo-122616, mo-23946, mo-330268, mo-348254, mo-35928, mo-499779, mo-385098, mo-463724, mo-434913, mo-253707, mo-427816, mo-466205, mo-384849, mo-294524, mo-314630, mo-240288, mo-298906, mo-314216, mo-457936, mo-404084, mo-385098, mo-356194, mo-302820, mo-184588, mo-306218, mo-344378, mo-124417, mo-145062, mo-262980, mo-250094, mo-58408, mo-84076, mo-177396, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-262682, mo-280607, mo-43580, mo-378603, mo-460564, mo-116686, mo-427079, mo-93081, mo-354786, mo-75496, mo-473746, mo-315624, mo-434486, mo-458546, mo-99685, mo-137664, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-441614, mo-260424, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-105854, mo-202645, mo-498032, mo-184984, mo-258694, mo-335693, mo-244450, mo-370427, mo-374305, mo-476334, mo-347216, mo-436781, mo-396240, mo-267905, mo-319686, mo-266152, mo-428554, mo-290603, mo-208392, mo-91044, mo-515546, mo-288505, mo-383052, mo-118460, mo-434606, mo-146434, mo-413429, mo-279946, mo-76496, mo-487156, mo-381946, mo-473444, mo-181963, mo-298101, mo-150568, mo-405292, mo-273262, mo-265384, mo-322846, mo-179540, mo-134131, mo-496151, mo-427342, mo-80134, mo-378415, mo-460930, mo-498188, mo-455401, mo-504769, mo-509819, mo-315990, mo-259569, mo-289888, mo-375913, mo-142316, mo-485976, mo-126366, mo-412548, mo-362768, mo-226832, mo-231679, mo-447673, mo-294006, mo-311838, mo-412168, mo-87099, mo-80340, mo-295243, mo-202788, mo-214954, mo-230428, mo-451754, mo-59026, mo-259430, mo-140252, mo-385917, mo-243842, mo-488551, mo-383232, mo-403687, mo-472713, mo-198947, mo-506822, mo-507561, mo-410046, mo-402181, mo-403541, mo-86542, mo-91373, mo-343476, mo-390480, mo-43201, mo-222116, mo-281142, mo-424653, mo-336468, mo-499996, mo-198982, mo-345722, mo-319952, mo-237308, mo-334047, mo-59807, mo-468423, mo-327159, mo-221131, mo-281900, mo-209079, mo-143272, mo-251723, mo-338256, mo-325231, mo-308598, mo-371999, mo-352463, mo-402419, mo-200524, mo-182682, mo-172798, mo-460002, mo-155162, mo-290056, mo-450548, mo-391652, mo-201370, mo-449366, mo-322998, mo-436751, mo-500618, mo-173146, mo-409053, mo-457329, mo-475124, mo-60164, mo-260058, mo-291061, mo-378850, mo-327844, mo-415333, mo-381310, mo-474694, mo-364814, mo-449366, mo-322998, mo-436751, mo-500618, mo-173146, mo-409053, mo-475124, mo-60164, mo-378850, mo-327844, mo-415333, mo-381310, mo-290056, mo-450548, mo-391652, mo-155162, mo-182682, mo-200524, mo-460002, mo-201370, mo-474694, mo-200524, mo-460002, mo-201370, mo-474694, mo-251723, mo-143272, mo-338256, mo-499996, mo-198982, mo-403687, mo-475124, mo-60164, mo-378850, mo-327844, mo-415333, mo-381310, mo-290056, mo-450548, mo-391652, mo-155162, mo-182682, mo-292152, mo-337392, mo-55954, mo-204206, mo-451450, mo-406684, mo-429378, mo-484024, mo-282722, mo-343158, mo-184890, mo-467094, mo-134653, mo-50804, mo-384084, mo-356819, mo-439282, mo-128985, mo-302718, mo-479648, mo-215178, mo-309838, mo-275093, mo-70345, mo-123085, mo-369793, mo-371030, mo-379170, mo-472517, mo-214586, mo-214586, mo-358502
+- `proof_pending`: mo-506109, mo-452461, mo-514052, mo-68595, oeis-a399934, oeis-a381015, oeis-a033212, oeis-a182097, oeis-a347840, oeis-a179290, oeis-a049828, oeis-a295089, oeis-a240222, mse-447334, mo-461736, mo-416421, mo-166116, mo-78626, mo-390251, mo-363036, mo-159481, mo-343853, mo-358964, mo-398305, mo-229620, mo-420574, mo-372469, mo-312627, mo-405068, mo-298511, mo-286138, mo-168721, mo-199898, mo-501062, mo-307176, mo-508213, mo-470850, mo-79322, mo-44799, mo-431639, mo-189196, mo-248612, mo-201374, mo-314180, mo-231938, mo-226852, mo-415945, mo-419454, mo-143308, mo-282404, mo-301063, mo-388726, mo-312145, mo-409105, mo-243099, mo-495186, mo-91959, mo-444294, mo-321023, mo-218304, mo-271939, mo-492416, mo-472987, mo-234787, mo-412889, mo-256555, mo-53456, mo-291645, mo-207360, mo-91718, mo-234939, mo-350690, mo-122616, mo-23946, mo-330268, mo-348254, mo-35928, mo-499779, mo-385098, mo-463724, mo-434913, mo-253707, mo-427816, mo-466205, mo-384849, mo-294524, mo-314630, mo-240288, mo-298906, mo-314216, mo-457936, mo-404084, mo-385098, mo-356194, mo-302820, mo-184588, mo-306218, mo-344378, mo-124417, mo-145062, mo-262980, mo-250094, mo-58408, mo-84076, mo-177396, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-262682, mo-280607, mo-43580, mo-378603, mo-460564, mo-116686, mo-427079, mo-93081, mo-354786, mo-75496, mo-473746, mo-315624, mo-434486, mo-458546, mo-99685, mo-137664, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-441614, mo-260424, mo-515596, mo-78556, mo-58408, mo-84076, mo-235588, mo-65664, mo-59638, mo-34741, mo-157564, mo-68950, mo-380144, mo-131174, mo-105854, mo-202645, mo-498032, mo-184984, mo-258694, mo-335693, mo-244450, mo-370427, mo-374305, mo-476334, mo-347216, mo-436781, mo-396240, mo-267905, mo-319686, mo-266152, mo-428554, mo-290603, mo-208392, mo-91044, mo-515546, mo-288505, mo-383052, mo-118460, mo-434606, mo-146434, mo-413429, mo-279946, mo-76496, mo-487156, mo-381946, mo-473444, mo-181963, mo-298101, mo-150568, mo-405292, mo-273262, mo-265384, mo-322846, mo-179540, mo-134131, mo-496151, mo-427342, mo-80134, mo-378415, mo-460930, mo-498188, mo-455401, mo-504769, mo-509819, mo-315990, mo-259569, mo-289888, mo-375913, mo-142316, mo-485976, mo-126366, mo-412548, mo-362768, mo-226832, mo-231679, mo-447673, mo-294006, mo-311838, mo-412168, mo-87099, mo-80340, mo-295243, mo-202788, mo-214954, mo-230428, mo-451754, mo-59026, mo-259430, mo-140252, mo-385917, mo-243842, mo-488551, mo-383232, mo-403687, mo-472713, mo-198947, mo-506822, mo-507561, mo-410046, mo-402181, mo-403541, mo-86542, mo-91373, mo-343476, mo-390480, mo-43201, mo-222116, mo-281142, mo-424653, mo-336468, mo-499996, mo-198982, mo-345722, mo-319952, mo-237308, mo-334047, mo-59807, mo-468423, mo-327159, mo-221131, mo-281900, mo-209079, mo-143272, mo-251723, mo-338256, mo-325231, mo-308598, mo-371999, mo-352463, mo-402419, mo-200524, mo-182682, mo-172798, mo-460002, mo-155162, mo-290056, mo-450548, mo-391652, mo-201370, mo-449366, mo-322998, mo-436751, mo-500618, mo-173146, mo-409053, mo-457329, mo-475124, mo-60164, mo-260058, mo-291061, mo-378850, mo-327844, mo-415333, mo-381310, mo-474694, mo-364814, mo-449366, mo-322998, mo-436751, mo-500618, mo-173146, mo-409053, mo-475124, mo-60164, mo-378850, mo-327844, mo-415333, mo-381310, mo-290056, mo-450548, mo-391652, mo-155162, mo-182682, mo-200524, mo-460002, mo-201370, mo-474694, mo-200524, mo-460002, mo-201370, mo-474694, mo-251723, mo-143272, mo-338256, mo-499996, mo-198982, mo-403687, mo-475124, mo-60164, mo-378850, mo-327844, mo-415333, mo-381310, mo-290056, mo-450548, mo-391652, mo-155162, mo-182682, mo-292152, mo-337392, mo-55954, mo-204206, mo-451450, mo-406684, mo-429378, mo-484024, mo-282722, mo-343158, mo-184890, mo-467094, mo-134653, mo-50804, mo-384084, mo-356819, mo-439282, mo-128985, mo-302718, mo-479648, mo-215178, mo-309838, mo-275093, mo-70345, mo-123085, mo-369793, mo-371030, mo-379170, mo-472517, mo-214586, mo-214586, mo-358502, mo-368023, mo-423730
 - `reported_solved_elsewhere`: mo-475391, mo-343532, mo-298479, mo-255880, oeis-a373487, oeis-a081278, oeis-a173239, oeis-a260160, mo-325756, mo-272369, mo-421132, mo-504267, mo-53952, mo-273748, mo-108612, mo-308678, mo-301313, mo-172220, mo-217754, mo-345518, mo-496664, mo-347680, mo-45578, mo-400746, mo-25052, mo-24440, mo-324762, mo-352521, mo-376909, mo-387071, mo-121390, mo-389251, mo-39255, mo-95575
 - `statement_under_review`: oeis-a389614, oeis-a216714, mse-3626640, mse-4782732, mse-698138, mo-435725, mse-2271294, mse-122690, mse-4781908, mo-369735, mo-426829
 
@@ -1159,12 +1220,34 @@ Lean notes that may help the next agent
 - 23:26 pending/open-rejections: total=0 listed=0 
 - 23:28 pending/open-rejections: total=0 listed=0 
 - 23:28 pending/open-rejections: total=0 listed=0 
-- 23:29 pending/open-rejections: total=0 listed=0
+- 23:29 pending/open-rejections: total=0 listed=0 
+- 23:31 pending/open-rejections: total=0 listed=0 
+- 23:31 pending/open-rejections: total=0 listed=0 
+- 23:31 pending/open-rejections: total=0 listed=0 
+- 23:32 pending/open-rejections: total=0 listed=0 
+- 23:37 pending/open-rejections: total=0 listed=0 
+- 23:37 pending/open-rejections: total=0 listed=0 
+- 23:39 pending/open-rejections: total=0 listed=0 
+- 23:40 pending/open-rejections: total=0 listed=0 
+- 23:40 pending/open-rejections: total=0 listed=0 
+- 23:42 pending/open-rejections: total=0 listed=0 
+- 23:42 pending/open-rejections: total=0 listed=0 
+- 23:45 pending/open-rejections: total=0 listed=0 
+- 23:47 pending/open-rejections: total=0 listed=0 
+- 23:47 pending/open-rejections: total=0 listed=0 
+- 23:48 pending/open-rejections: total=0 listed=0 
+- 23:48 pending/open-rejections: total=0 listed=0 
+- 23:51 pending/open-rejections: total=0 listed=0 
+- 23:54 pending/open-rejections: total=0 listed=0 
+- 23:55 pending/open-rejections: total=0 listed=0
 
 ## Kind of result, one line per checked file
 
 Honest classification. Unless a line says otherwise the statement is a named MathOverflow statement that turned out to be an ordinary theorem: the desk lists it as kind `open`, but it is not an open question.
 
+- `Bugeaud01.waldschmidt.R1.H1.R1.H1`: integer-exponent bound gives real-exponent bound. Kind: routine bridge lemma inside a reduction of an open problem (the open content is the sibling H2, a lower bound for the distance from e^n to the nearest integer).
+- `Erdos564.erdos_564.R1.H1.R3.H1`: Ramsey property is monotone in the ground set. Kind: routine monotonicity lemma inside a reduction of an open Erdos problem (no open content).
+- `Erdos711.erdos_711.parts.i.R3.H1`: diagonal bridge to n^(1+o(1)). Kind: routine bridge lemma (diagonal argument) inside a reduction of an open Erdos problem; the open content is the sibling H2.
 - `Erdos854.erdos_854.parts.ii.R2.H1`: bridge with c = 1/m. Kind: routine bridge lemma inside a reduction of an open problem (divide by m); the open content is the sibling H2.
 - `Green21.green_21.R2.H3`: compactness transfer for Rado colourings. Kind: standard compactness lemma (known argument) serving as a step of a reduction of an open problem; the reduction itself is defective at k = 0 (see open-attempts log).
 - `Green43.green_43.R2.H1`: incidence supply from primes in a dyadic interval. Kind: standard analytic lemma with real content (Chebyshev-type dyadic prime count plus double counting), one hypothesis of a reduction of Green's open problem 43; the open content is the sibling H2.
@@ -1232,6 +1315,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-23867`: k^omega(N) <= N when all prime factors are >= k. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-240464`: two nonzero 2 x 2 determinants force a nonzero mixed minor. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-242304`: m <= 2^n and n <= 2^m. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-243756`: A^2+AB+BA need not be positive definite. Kind: routine explicit counterexample under an 'open' label (2x2 matrices, arithmetic check).
 - `mo-247468`: (1 - mu)/s is the smallest |w| with |w s - 1| <= mu. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-248806`: three small positions. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-251895`: two different functions with zero derivative solve the weak problem. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1268,6 +1352,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-291754.R1.H2`: no sphere of radius below sqrt 74 has 100 lattice points. Kind: one half (lower bound) of a question labelled open that is in fact a finite computation; a routine verified computation, not an open problem.
 - `mo-29586`: kernel of the graph Laplacian = functions constant on connected components. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-297397`: Sum of Mertens function over floor(N/n) equals 1. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-299522`: triangle counts on three vertices. Kind: routine finite check under an 'open' label (graphs on 3 vertices).
 - `mo-300704`: Negation swap involution facts. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-301738`: Bolzano / intermediate value theorem on [a,b]. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-301754`: Solving w + a max(0,g+w) = f. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1297,6 +1382,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-343379`: Fibres of size at most one iff bijective on Fin n. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-348003`: Value at zero of a root expression and a power series. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-349386`: Two-colourings of the 4-cycle with prescribed monochromatic edges. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-350448.R2.H1`: integer Sidon bounds give two-sided real bounds. Kind: routine bridge lemma inside a reduction of an open question (Sidon sets in finite groups); the open content is the sibling hypothesis.
 - `mo-350566`: Polynomial identity for p=2k+3, q=p+2. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-351608`: Pauli matrices pairwise do not commute. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-351734`: Degree of minimal polynomial divides extension degree. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1343,6 +1429,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-412635`: straight-line path has constant velocity; zero time-derivative gives rho 1 = rho 0. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-412914`: sample covariance of x and c - x equals minus the variance. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-416266`: Group order bound from two subgroup orders. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-416719`: weighted orthogonality of the rows of an explicit 5x5 matrix. Kind: routine polynomial identity check under an 'open' label.
 - `mo-418802`: ultrafilter lemma. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-419680`: The 5-cycle and pentagram partition pairs in Z/5. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-423906`: Trace of X^T X is the sum of squared entries. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1382,6 +1469,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-457329`: associativity and Lipschitz in t. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-458817`: integral of the indicator of t = 0 over (0,1) is discontinuous at t = 0. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-459869`: u/(u+v) <= 1/4 iff u <= v/3; integral of v/3 on [0,1] is 1/6. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-461904`: a non-standard commutative monoid on Q satisfying the listed axioms. Kind: existence statement settled by an explicit counterexample constructed in this session (elementary, not routine); I did not check whether the MathOverflow thread already has this answer, so treat it as a solved question rather than an open problem.
 - `mo-466462`: Primorial at most 4^n. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-466728`: finite graph extending finitely many partial automorphisms (EPPA for graphs). Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-469808`: five Machin-like arctan formulas. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1395,6 +1483,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-484064`: Omega(2^p-1) at most p/log p. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-484326`: additive functions on the simplex are increments f t - f s. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-486195`: Rings with x^3 = x are commutative. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-486512`: Brahmagupta identity, two-square divisors, failure for x^2+5y^2. Kind: known textbook theorems under an 'open' label (Brahmagupta identity, Fermat two squares, class number 2 example).
 - `mo-487232`: Graph of a continuous function is path-connected. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-490942`: Tonelli for nonnegative functions on R x R. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-491598`: Krein-Milman. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1424,6 +1513,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-95638`: discriminant of a nontrivial number field exceeds 2. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mse-948616.R1.H1`: infinitely many valid primes when d+1 is squarefree. Kind: open step with real content (Zsigmondy-type argument); with H2 it covers every hypothesis of reduction mse-948616.R1, so the pair settles the parent question once merged.
 - `mse-948616.R1.H2`: no valid multiples when d+1 is not squarefree. Kind: open step with real content; companion of H1 in reduction mse-948616.R1.
+- `oeis-a069581.R1.H1`: parity of the number of odd greedy steps. Kind: elementary half of an open problem (parity of the step count, conditional on termination); the open odd-greedy termination conjecture is the sibling H2.
 - `oeis-a236192.R1.H1`: vacuous finite range. Kind: vacuous step (empty range n <= 100 and 370 < n); no progress on the open parent.
 - `oeis-a278560.R1.H1`: 1-3-5 representations for n <= 300. Kind: finite special case (n <= 300) of Sun's 1-3-5 conjecture; the full statement is, from memory, a proved theorem (Machiavelo-Tsopanidis), not verified tonight.
 - `oeis-a282318.R1.H1`: finite range n <= 300. Kind: special case of an open question: the finite range n <= 300, by a witness table.
