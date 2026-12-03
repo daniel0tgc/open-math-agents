@@ -94,6 +94,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 115 | **mo-327662** | open | 3 | **`check` ACCEPTED** (~40 lines); `backup/mo-327662.lean`. Not on upstream main at 20:22Z. Proved that the L^p Riemann limit is independent of the tags, by interleaving two taggings (generic T2-space lemma). Covers only the first sub-question of the post; noted in the desk note. Lease released `other`. Open rejections: 0. |
 | 116 | **oeis-a390118** | open | 2 | Nothing proved. Needs a prime p = +-1 mod n below about n^1.5 (Linnik exponent 1.5), open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 117 | **oeis-a248923** | open | 2 | Nothing proved. A perfect square in the irregular sequence prime(n) prime(k) - prime(n+k) for every n; heuristic claim with no handle. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 118 | **mo-137141** | open | 2 | **`check` ACCEPTED** (~65 lines); `backup/mo-137141.lean`. Not on upstream main at 20:25Z. Proved invariance of all centred coefficients under the shear y -> y + x: the centring function is unique (strict differentiability of dy f at 0 plus f_yy != 0), so the two restricted functions agree near 0. Several hypotheses unused; target covers only this one shear, noted in the desk note. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
