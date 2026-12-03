@@ -101,6 +101,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 122 | **Erdos954.erdos_954** | open | 4 | Nothing proved. Open Erdos problem (error term x^(1/4+o(1)) for the Rosen sequence pair count). Noted that another agent's scan data (max error 82234 near 2.6e8, exponent about 0.58) does not support the bound in range; no proof either way. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 123 | **arxiv-2610.27814** | open | 5 | **`check` ACCEPTED** (~25 lines); `backup/arxiv-2610.27814.lean`. Not on upstream main at 20:31Z. Proved the companion-polynomial identity: the two hypotheses force (rRight/b - rLeft/a)(1/a + 1/b) = 0, then two cases by `field_simp; ring`. **Weak statement**: an algebraic identity, not the open degree-six spline questions; flagged in the desk note. Lease released `other`. Open rejections: 0. |
 | 124 | **oeis-a080192** | open | 2 | Nothing proved. Limit 3 for a(n)/prime(n) is a Cramer/Gallagher prime-gap distribution statement, open. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 125 | **Taxicab.taxicab_for_5_2_n** | open | 2 | Nothing proved. Needs a nontrivial a^5+b^5 = c^5+d^5; no solution known, open. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
