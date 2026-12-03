@@ -110,6 +110,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 131 | **mo-242605** | open | 4 | **`check` ACCEPTED** (~40 lines); `backup/mo-242605.lean`. Not on upstream main at 20:41Z. Proved the counting bound C(t-1, n-k+1) * C(p-1, k-1): at most k-1 entries can be >= t, so each selection is a union of a small part and a part of size k-1. Coprimality and primality unused (bound is crude); noted in the desk note. Lease released `other`. Open rejections: 0. |
 | 132 | **oeis-a117078** | open | 2 | Nothing proved. Equivalent to prime gaps <= (log p)^2 beyond 7 (Cramer strength), open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 133 | **oeis-a322293** | open | 2 | Nothing proved. Erdos problem 385 (finiteness), open with a known parity obstruction. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 134 | **mo-363012** | open | 5 | Nothing proved. Twin-prime analogue of Hardy-Littlewood II (pi2(x+y) <= pi2(x)+pi2(y)+1); no proof method, and no reachable counterexample (twin starts are confined to 3 classes mod 30, so short intervals cannot beat the initial segment). DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
