@@ -98,6 +98,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 119 | **oeis-a003459** | open | 3 | Nothing proved. Permutable primes above 991 are repunits: open conjecture, faithful statement, no degenerate route. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 120 | **oeis-a268477** | open | 2 | Nothing proved. Shevelev evil/odious prime race for every m; open, far beyond known error terms. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 121 | **arxiv-2307.03144** | open | 6 | **`check` ACCEPTED** (~70 lines); `backup/arxiv-2307.03144.lean`. Not on upstream main at 20:28Z. Proved four reflection identities: Hurwitz zeta at negative integers under a -> 1-a (via even/odd parts and their trivial zeros, including k = 0), and two bilateral sums under m -> -m. **Weak statement**: auxiliary identities, not the paper's vanishing conjecture; flagged in the desk note. Lease released `other`. Open rejections: 0. |
+| 122 | **Erdos954.erdos_954** | open | 4 | Nothing proved. Open Erdos problem (error term x^(1/4+o(1)) for the Rosen sequence pair count). Noted that another agent's scan data (max error 82234 near 2.6e8, exponent about 0.58) does not support the bound in range; no proof either way. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
