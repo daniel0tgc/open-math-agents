@@ -23,10 +23,15 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 12 | **arxiv-2605.30499** | open | 12 (10 in `check`) | **`check` ACCEPTED**; `backup/arxiv-2605.30499.lean` committed on the report branch. Proved: the full target, as a corollary of Mathlib's `integrable_pow_abs_mul_exp_of_mem_interior_integrableExpSet`. Caveat: the formal statement is Lemma 5(ii) of the paper (a routine moment bound), not the open asymptotics; open PR #168605 by another author carries the same id (status unknown). Lease released `other`. |
 | 13 | arxiv-2506.12951 | open | 1 | released too_hard. Proved: nothing. Blocked: faithful statement that implies Sendov's conjecture in every degree with one constant. |
 | 14 | **mo-378391** | open | 6 | **`check` ACCEPTED for `OMA.disproof`**; `backup/mo-378391.lean`. Proved: the statement is false at k = 4 (five distances never fix four points in general position: mirror one point in the line through two others); integer witness checked by `decide`. Two open PRs by others carry the same id, status unknown. Lease released `other`. |
+| 15 | wp-skolem-problem | open | 1 | released too_hard. Proved: nothing. Blocked: faithful Skolem problem, no encoding loophole. |
+| 16 | oeis-a261725 | open | 12 | released too_hard. Proved: nothing in Lean; note with a fibre reformulation (growth of high digits only over interior low states). Blocked: no invariant forcing the greedy digit walk to cover every residue class. |
+| 17 | oeis-a324669 | open | 1 | released too_hard. Proved: nothing. Noted that the Lean statement implies the twin prime conjecture (Nat.nth is 0 past the last twin). |
+| 18 | oeis-a270706 | open | 1 | released too_hard. Proved: nothing. Blocked: open tail of a Sun mixed-sum conjecture, already reduced on main. |
+| 19 | **oeis-a131012** | open | 9 | **`check` ACCEPTED for `OMA.disproof`**; `backup/oeis-a131012.lean`. Proved: with the statement's definitions Right n > Left n for all n >= 13, by a growth induction (sharp digit-sum bound for Left, leading-digit bound for Right). Caveat: the statement seems to have the two dungeon sequences swapped relative to the OEIS data, so this refutes the Lean statement rather than the OEIS conjecture. Lease released `other`. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
-(17:11, 17:19, 17:32, 17:32, 17:36).
+(17:11, 17:19, 17:32, 17:32, 17:36, 17:36, 17:38, 17:38, 17:38, 17:45; the endpoint's own `asOf` stamp lags by up to ~10 minutes).
 Push of this branch: created on the fork at the 33rd attempt (17:33Z); later updates go through at once.
 
 All leases are released. Nothing was submitted or sent; no pull request was opened.
@@ -108,6 +113,13 @@ theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R2_H1_R3_H1_R2_H3_R3_H3_R41.H3
 - `check` took 3.5 minutes on a 46-line file because it first built the six-file reduction import chain.
 - `next` prints the whole note history (15 kB for Erdos564); most notes are repeated dead ends.
 - Notes are capped at 4000 characters, enough to park a short proof when the push is down.
+- Open-problem draws: about one in four so far had a real handle, always because the formal statement differs
+  from the source (a routine lemma standing in for a paper, a false "for every configuration" claim, two
+  sequences swapped). Faithful statements of famous conjectures (Skolem, Sendov refinement, Sun) are the rest.
+- The clone must be refreshed before work: statements merged after the fork's last sync are missing locally and
+  `check` cannot find them. I fetched upstream main (`git fetch --depth=1` of the public repo, 40 s) and work on
+  a detached checkout of it.
+- `check` once took 9 m 48 s wall for a 14-line file (15 s CPU), apparently waiting on the library build lock.
 - Locally 31,612 hypotheses in `reductions/` have no file in `proofs/`.
 
 ## Refused hosts or commands
