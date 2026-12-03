@@ -109,6 +109,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 130 | **mo-34657** | open | 5 | **`check` ACCEPTED** (~65 lines); `backup/mo-34657.lean`. Not on upstream main at 20:38Z. Proved Cohn's universal-functor proposition in typed form: a pointwise universal element rho A in F(A, U0 A) determines a unique morphism map that is functorial, natural and dinatural. A known textbook result rather than an open problem. Lease released `other`. Open rejections: 0. |
 | 131 | **mo-242605** | open | 4 | **`check` ACCEPTED** (~40 lines); `backup/mo-242605.lean`. Not on upstream main at 20:41Z. Proved the counting bound C(t-1, n-k+1) * C(p-1, k-1): at most k-1 entries can be >= t, so each selection is a union of a small part and a part of size k-1. Coprimality and primality unused (bound is crude); noted in the desk note. Lease released `other`. Open rejections: 0. |
 | 132 | **oeis-a117078** | open | 2 | Nothing proved. Equivalent to prime gaps <= (log p)^2 beyond 7 (Cramer strength), open. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 133 | **oeis-a322293** | open | 2 | Nothing proved. Erdos problem 385 (finiteness), open with a known parity obstruction. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
