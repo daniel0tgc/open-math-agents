@@ -91,6 +91,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 112 | **oeis-a240708** | open | 2 | Nothing proved. Target implies Goldbach (both summands must be primes with a prime neighbour within 6). DEAD END note; released `too_hard`. Open rejections: 0. |
 | 113 | **opg-generalised-empty-hexagon-conjecture** | open | 3 | Nothing proved. Faithful statement; the l = 3 case is the Gerken-Nicolas empty hexagon theorem (not in Mathlib) and l >= 4 is open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 114 | **oeis-a386703** | open | 2 | Nothing proved. p(n) mod q(n) never 0 or +-1 for n > 7 (partition vs strict-partition counts); coincidence statement with no method, searched to 50000 by others. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 115 | **mo-327662** | open | 3 | **`check` ACCEPTED** (~40 lines); `backup/mo-327662.lean`. Not on upstream main at 20:22Z. Proved that the L^p Riemann limit is independent of the tags, by interleaving two taggings (generic T2-space lemma). Covers only the first sub-question of the post; noted in the desk note. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
