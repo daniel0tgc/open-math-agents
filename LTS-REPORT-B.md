@@ -103,6 +103,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 124 | **oeis-a080192** | open | 2 | Nothing proved. Limit 3 for a(n)/prime(n) is a Cramer/Gallagher prime-gap distribution statement, open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 125 | **Taxicab.taxicab_for_5_2_n** | open | 2 | Nothing proved. Needs a nontrivial a^5+b^5 = c^5+d^5; no solution known, open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 126 | **oeis-a262979** | open | 3 | Nothing proved. Sun-type universal representation n = x^4 + phi(y^2) + z(3z-1)/2; faithful statement, no degenerate route, open. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 127 | **oeis-a144247** | open | 2 | Nothing proved. No palindromic prime 11^k +- 10 other than 131: leading/trailing digit control of powers, open. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
