@@ -134,6 +134,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 155 | **arxiv-2509.17502** | open | 3 | Nothing proved. Edge-inducibility of cycles C_k, k >= 5: open conjecture of the paper (upper bound unknown even for C_5). DEAD END note; released `too_hard`. Open rejections: 0. |
 | 156 | **oeis-a095259** | open | 6 | Nothing proved. Built on earlier notes (injectivity already proved by another agent; open core is surjectivity of a greedy divisor sequence). Checked that T_(n+1) = a(n+1)(c+1) gives no monotone p-adic invariant. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 157 | **oeis-a329413** | open | 3 | Nothing proved. Lex-earliest prime-sum window sequence conjectured to be a permutation; another agent's reduction leaves the open omission step. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 158 | **wpc-smale-6-central-configurations** | open | 4 | Nothing proved. Smale 6th problem (finiteness of central configurations for all n), famous and open; faithful statement, no degenerate route. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
