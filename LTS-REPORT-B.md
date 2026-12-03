@@ -81,6 +81,8 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 102 | **oeis-a171154** | open | 3 | Nothing proved. Equivalent to 10 C(n)+1 prime for infinitely many n (primes in a concatenation sequence); formal statement faithful, no degenerate route. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 103 | **oeis-a271381** | open | 2 | Nothing proved. Three Sun-type universal representation conjectures (u^2+v^2+x^3+y^3 and u^2+v^2+three fourth powers), each open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 104 | **mo-308598** | open | 4 | **`check` ACCEPTED** (compact top => coatomic lattice); `backup/mo-308598.lean`. Not on upstream main at 20:01Z. **Degenerate statement**: only the textbook fact that a nonzero finitely generated module has a maximal submodule, not the group-ring question; flagged in the desk note. Lease released `other`. Open rejections: 0. |
+| 105 | **mo-132405** | open | 0 | Already proved on upstream main; auto-released `other`, no work. |
+| 106 | **arxiv-2402.06090** | open | 6 | Nothing proved. Research conjecture (spanning-tree polynomial homaloidal iff graph chordal); definitions faithful, no degenerate route, converse is open and the known direction needs explicit birational inverses in a fraction field. Also noted that all statement definitions are private. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
