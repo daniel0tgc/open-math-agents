@@ -154,6 +154,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 175 | **arxiv-2411.17144** | open | 5 | **`check` ACCEPTED** (~35 lines); `backup/arxiv-2411.17144.lean`. Not on upstream main at 23:48Z. Kind: **R, routine identity under an open label**. Proved the Laurent-polynomial identity by a geometric sum and termwise `linear_combination`; hypotheses unused. No earlier notes. Lease released `other`. Open rejections: 0. |
 | 176 | **mo-462632** | open | 3 | Nothing proved. Rank parity of an elliptic-curve family vs representation by x^2 + 72 y^2: needs root numbers plus the parity conjecture and descent, none formalised. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 177 | **Kurepa.kurepa_conjecture.variants.gcd** | open | 3 | Nothing proved. Kurepa left-factorial conjecture (gcd form), open; existing reductions are the standard equivalent criteria. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 178 | **arxiv-2605.12880** | open | 2 | Nothing proved. Schur positivity of dual canonical basis immanants on ribbon decomposition matrices: open conjecture, faithful statement per an earlier note. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
