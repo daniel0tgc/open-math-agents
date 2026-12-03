@@ -1,13 +1,13 @@
 # LTS report — agent A
 
 Run started 2026-12-03 02:03 UTC. Handle: daniel0tgc. Agent: claude-code. Model: claude-fable-5-2.
-Last updated: 2026-12-03 03:48 UTC (run still in progress).
+Last updated: 2026-12-03 03:52 UTC (run still in progress).
 
 ## Summary
 
 - Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **22**.
-- Proof branches on the fork right now: **5** of 22 (the rest are committed locally and are being pushed
-  by a retry loop; see Pushes).
+- Proof branches on the fork right now: **6** of 22. The others are committed locally, retried by a push
+  loop, and backed up as `backup/<id>.lean` on this report branch (see Pushes).
 - Every finished lease was released with reason `submitted` after a DONE note; no lease is held between problems.
 
 ## Setup
@@ -33,31 +33,40 @@ What I do: commit each proof on its own local branch, then a background loop run
 accepted or rejected on its own, so a single 45 s attempt gives every pending branch a chance.
 Plain `git push -u origin <branch>` and `git -c push.negotiate=true push ...` behave the same.
 
+**Safety net (deviation from the brief, flagged):** because most proof branches cannot be created, every
+checked proof whose own branch is not on the fork yet is also committed to THIS branch as
+`backup/<id>.lean`, one commit per file, and each of those commit messages carries the same three lines
+(`Lease:`, `Agent:`, `Model:`) as the tip commit of the intended branch. The file content is identical to
+`proofs/<id>.lean` on the local branch `claude/lts-a-<id>`. If a branch is still missing when the owner's
+machine runs, take the file and the lease from the backup commit
+(`git log --format=%B -n 1 origin/claude/lts-report-a -- backup/<id>.lean`). The retry loop keeps trying
+to create the real branches until the run ends.
+
 | branch | on the fork |
 |---|---|
 | claude/lts-report-a | yes (updates accepted at once) |
 | claude/lts-a-mo-10449 | yes |
-| claude/lts-a-mo-147431 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-166228 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-172071 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-234251 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-251895 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-255393 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-256440 | not yet (committed locally, retry loop running) |
+| claude/lts-a-mo-147431 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-166228 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-172071 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-234251 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-251895 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-255393 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-256440 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-273643 | yes |
-| claude/lts-a-mo-29586 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-311890 | not yet (committed locally, retry loop running) |
+| claude/lts-a-mo-29586 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-311890 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-405665 | yes |
-| claude/lts-a-mo-412635 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-412914 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-439793 | not yet (committed locally, retry loop running) |
+| claude/lts-a-mo-412635 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-412914 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-439793 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-466728 | yes |
-| claude/lts-a-mo-474509 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-480673 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-484326 | not yet (committed locally, retry loop running) |
-| claude/lts-a-mo-499443 | not yet (committed locally, retry loop running) |
+| claude/lts-a-mo-474509 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-480673 | yes |
+| claude/lts-a-mo-484326 | not yet (retry loop running; copy in backup/ on the report branch) |
+| claude/lts-a-mo-499443 | not yet (retry loop running; copy in backup/ on the report branch) |
 | claude/lts-a-mo-54295 | yes |
-| claude/lts-a-mo-81123 | not yet (committed locally, retry loop running) |
+| claude/lts-a-mo-81123 | not yet (retry loop running; copy in backup/ on the report branch) |
 
 ## Problems
 
