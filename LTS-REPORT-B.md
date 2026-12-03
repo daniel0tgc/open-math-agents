@@ -118,6 +118,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 139 | **mo-206946** | open | 7 | No Lean file. Another agent already announced a checked disproof (D8 construction) and two further open PRs carry the id, so I did not duplicate it. Checked on paper that no simpler counterexample exists with L = F (then M is normal with infinite elementary abelian quotient), i.e. a proper finite-index L is essential. DEAD END note; released `other`. Open rejections: 0. |
 | 140 | **mo-494953** | open | 0 | Already proved on upstream main; auto-released `other`, no work. |
 | 141 | **arxiv-2204.12720** | open | 3 | Nothing proved. The full Erdos similarity conjecture; open already for the sequence 2^(-k). No earlier notes. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 142 | **oeis-a294179** | open | 3 | Nothing proved. Only finitely many a(n) are Carmichael: needs control of least weak-Korselt and least Carmichael numbers with n prime factors, open; faithful statement, no junk-value route. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
