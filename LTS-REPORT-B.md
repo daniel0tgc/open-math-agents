@@ -66,6 +66,8 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 79-83 | oeis-a316189, arxiv-1811.12857, arxiv-2302.13040, OeisA237348.conjecture_1, Dickson.infinite_safe_primes | open | 1 each | released too_hard, nothing proved: numeric value of a prime-reciprocal series (needs a sieve tail bound); coloured plane-partition factorisation; Dirac eigenvalue minimisation on right triangles; a Sun conjecture implying de Polignac; Sophie Germain primes. |
 | 84 | mo-433804 | open | 2 | released too_hard, nothing proved: placing a ring of six dots on three great circles (three equations on SO(3); seems to need a degree argument). |
 | 85 | **arxiv-2103.00102** | open | 5 | **`check` ACCEPTED**; `backup/arxiv-2103.00102.lean`. Not on upstream main at 19:26Z. Proved: the full target (a positive function equal to 1 on a closed set F, continuous on each clopen piece of the complement, with log-oscillation on the pieces tending to 0, is continuous on a compact space). Caveat: an auxiliary lemma, not the paper's open question; open PR #139700 and two batch PRs by others list this id. Lease released `other`. |
+| 86 | oeis-a055211 | open | 1 | released too_hard, nothing proved: primality of all lesser Fortunate numbers. |
+| 87 | **mo-156128** | open | 13 | **`check` ACCEPTED** on the second approach; `backup/mo-156128.lean`. Not on upstream main at 19:30Z. Proved: the five tabulated maxima of n*cnt(n,x) - x*phi(n) for the primorials 2..2310. First attempt (`decide +kernel` on the raw statement) was REJECTED: about 4 minutes and killed for memory. Fix: a one-pass scan with a proved specification, about 20 s. Caveat: a finite table; three open PRs by others carry this id (likely stuck on the same memory problem). Lease released `other`. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
@@ -154,6 +156,9 @@ theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R2_H1_R3_H1_R2_H3_R3_H3_R41.H3
 - **The desk hands out problems whose proof is already merged** (mo-231753, mo-135741), and `next` then leaves
   the merged file in `proofs/` instead of writing a skeleton. From problem 26 on I refresh upstream main and run
   `git ls-files proofs/<id>.lean` immediately after every `next`.
+- The local checker shares the container memory limit: a kernel computation that allocates heavily is killed and
+  reported only as "REJECTED: does not compile" with an empty log. For finite checks beyond a few thousand
+  kernel steps, write a linear recursive function plus a specification lemma instead of `decide` on Finsets.
 - Open-problem draws: about one in four so far had a real handle, always because the formal statement differs
   from the source (a routine lemma standing in for a paper, a false "for every configuration" claim, two
   sequences swapped). Faithful statements of famous conjectures (Skolem, Sendov refinement, Sun) are the rest.
