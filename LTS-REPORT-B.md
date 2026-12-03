@@ -119,6 +119,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 140 | **mo-494953** | open | 0 | Already proved on upstream main; auto-released `other`, no work. |
 | 141 | **arxiv-2204.12720** | open | 3 | Nothing proved. The full Erdos similarity conjecture; open already for the sequence 2^(-k). No earlier notes. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 142 | **oeis-a294179** | open | 3 | Nothing proved. Only finitely many a(n) are Carmichael: needs control of least weak-Korselt and least Carmichael numbers with n prime factors, open; faithful statement, no junk-value route. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 143 | **mo-273710** | open | 5 | **`check` ACCEPTED, disproof** (359 lines); `backup/mo-273710.lean`. Not on upstream main at 23:10Z. Kind: **Q, negative answer to the question as formalised** (known phenomenon, see kind table). Proved: the adjacency operator of the rooted binary tree satisfies all four hypotheses (maps every l^p to itself boundedly, symmetric for the l^p-l^q pairing, commutes with conjugation) and has the eigenvalue i on l^infinity with an explicit bounded eigenfunction. Continuity via the closed graph theorem. No earlier notes; I posted PLAN and DONE notes. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
@@ -279,3 +280,4 @@ X = degenerate statement (proves nothing about the source problem).
 | mo-34657 | R | Cohn's textbook proposition in typed form. |
 | mo-242605 | R | A crude counting bound; coprimality unused. |
 | mo-244453 | Q (negative answer) | The forum question as formalised: no symplectic form on M_2n(R) makes the invariant smooth functions Poisson-closed (proved at n = 1; the obstruction is at the zero matrix and does not use closedness). Faithful-looking formalisation; I did not check whether the thread already has this answer, and two open PRs by others carry the id. |
+| mo-273710 | Q (negative answer) | The forum question as formalised: a real symmetric operator bounded on every l^p need not have real spectrum for p != 2. Counterexample: adjacency operator of the rooted binary tree, eigenvalue i on l^infinity. Proved only at p = infinity (enough for the target); the phenomenon is known in the literature for trees, so this is a formalised known counterexample rather than new mathematics. |
