@@ -106,6 +106,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 127 | **oeis-a144247** | open | 2 | Nothing proved. No palindromic prime 11^k +- 10 other than 131: leading/trailing digit control of powers, open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 128 | **SolitaryNumber.is_ten_solitary** | open | 2 | Nothing proved. Whether 10 is solitary: well-known open problem; existing reduction chain leaves the open odd-square case. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 129 | **oeis-a396357** | open | 5 | Nothing proved. Hexagonal-spiral EKG-type greedy sequence; hand-traced the spiral definition (correct for the first two rings, no degenerate route); surjectivity is open. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 130 | **mo-34657** | open | 5 | **`check` ACCEPTED** (~65 lines); `backup/mo-34657.lean`. Not on upstream main at 20:38Z. Proved Cohn's universal-functor proposition in typed form: a pointwise universal element rho A in F(A, U0 A) determines a unique morphism map that is functorial, natural and dinatural. A known textbook result rather than an open problem. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
