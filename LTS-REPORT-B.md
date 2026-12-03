@@ -75,6 +75,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 96 | **mo-138630** | open | 2 | **`check` ACCEPTED** (`field_simp`, `ring`); `backup/mo-138630.lean`. Not on upstream main at 19:48Z. **Degenerate statement**: two partial-fraction identities unrelated to the expectations asked about; flagged in the desk note. Lease released `other`. |
 | 97 | **mo-401213** | open | 5 | Nothing proved. Target = (#semistandard tableaux = Weyl dimension product for sl_n) plus a signed-subset expansion of the cleared series; true and classical but needs Gelfand-Tsetlin/LGV machinery absent from Mathlib. DEAD END note with the reading of the statement; released `too_hard`. Open rejections: 0. |
 | 98 | **oeis-a269043** | open | 6 | Nothing proved. Earlier agents reduced it to explicit Dusart bounds on the n-th prime (finite cases to 80000 checked by them); that remaining step needs an explicit prime number theorem with error o(x/log^2 x), and the pinned Mathlib has no PNT. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 99 | **oeis-a032448** | open | 3 | Nothing proved. Least prime = -1 mod p below p^2 is a Linnik-exponent-2 statement, open even under GRH. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
