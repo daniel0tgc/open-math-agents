@@ -73,6 +73,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 94 | **mo-416024** | open | 8 | **`check` ACCEPTED**; `backup/mo-416024.lean`. Not on upstream main at 19:43Z. Proved: the full target, infinitely many primitive positive solutions of x^3 + y^3 + z^3 = w^3, from Ramanujan's quadratic family at n = 21(m+1) with a Bezout certificate for primitivity. Caveat: only the k = 3 statement that was formalised; two open PRs and a batch PR by others list this id. Lease released `other`. |
 | 95 | oeis-a234475 | open | 1 | released too_hard, nothing proved: a Sun conjecture on strict partition numbers. |
 | 96 | **mo-138630** | open | 2 | **`check` ACCEPTED** (`field_simp`, `ring`); `backup/mo-138630.lean`. Not on upstream main at 19:48Z. **Degenerate statement**: two partial-fraction identities unrelated to the expectations asked about; flagged in the desk note. Lease released `other`. |
+| 97 | **mo-401213** | open | 5 | Nothing proved. Target = (#semistandard tableaux = Weyl dimension product for sl_n) plus a signed-subset expansion of the cleared series; true and classical but needs Gelfand-Tsetlin/LGV machinery absent from Mathlib. DEAD END note with the reading of the statement; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
