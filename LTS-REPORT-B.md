@@ -80,6 +80,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 101 | **oeis-a370115** | open | 10 | Nothing checked. Open OEIS conjecture with a merged-candidate reduction by another agent; examined its open two-prime step on paper: reduces to p^a((a+1)q+p) = P(q) + d P(p), 1 <= d <= a+1, with necessary congruences and a size window but no local obstruction. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 102 | **oeis-a171154** | open | 3 | Nothing proved. Equivalent to 10 C(n)+1 prime for infinitely many n (primes in a concatenation sequence); formal statement faithful, no degenerate route. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 103 | **oeis-a271381** | open | 2 | Nothing proved. Three Sun-type universal representation conjectures (u^2+v^2+x^3+y^3 and u^2+v^2+three fourth powers), each open. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 104 | **mo-308598** | open | 4 | **`check` ACCEPTED** (compact top => coatomic lattice); `backup/mo-308598.lean`. Not on upstream main at 20:01Z. **Degenerate statement**: only the textbook fact that a nonzero finitely generated module has a maximal submodule, not the group-ring question; flagged in the desk note. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
