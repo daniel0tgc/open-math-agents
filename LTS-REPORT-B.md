@@ -143,6 +143,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 164 | **arxiv-1809.04421** | open | 3 | Nothing proved. Infinitely many non-fertility numbers (stack-sorting preimage counts): open conjecture; fertility numbers have density 1 so no counting argument. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 165 | **mse-16887** | open | 4 | Nothing proved. Existence of a positive solution of x^4 + y^4 + 1 = z^2: none known up to 10^8 (others' searches), no construction available. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 166 | **arxiv-2106.06262** | open | 3 | Nothing proved. Coloured Rogers-Ramanujan type partition identities for all ranks and levels (two conjecture families); open in general. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 167 | **oeis-a157655** | open | 4 | Nothing proved. Every term contains digit 1: equivalent to short prime gaps (below p^0.3) after specific primes; checked that no parity or mod 3 obstruction exists. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
