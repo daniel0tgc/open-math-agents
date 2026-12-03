@@ -141,6 +141,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 162 | **wp-is-there-a-covering-system-with-odd-distinct-moduli** | open | 2 | Nothing proved. Erdos-Selfridge odd covering problem, famous and open in both directions; faithful statement. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 163 | **mo-346180** | open | 5 | **`check` ACCEPTED** (~85 lines); `backup/mo-346180.lean`. Not on upstream main at 23:33Z. Kind: **R, known result (reference request)**. Proved: saturation by f keeps exactly the primary components whose radical misses f, and over an algebraically closed field V(I : f^infinity) is the Zariski closure of V(I) minus V(f) (Mathlib Nullstellensatz). No earlier notes. Lease released `other`. Open rejections: 0. |
 | 164 | **arxiv-1809.04421** | open | 3 | Nothing proved. Infinitely many non-fertility numbers (stack-sorting preimage counts): open conjecture; fertility numbers have density 1 so no counting argument. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 165 | **mse-16887** | open | 4 | Nothing proved. Existence of a positive solution of x^4 + y^4 + 1 = z^2: none known up to 10^8 (others' searches), no construction available. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
