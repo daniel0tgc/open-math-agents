@@ -182,6 +182,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 203 | **mo-93997** | open | 2 | Nothing proved. A pattern of avoidability index 6: known open problem in combinatorics on words. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 204 | **mo-384121** | open | 4 | Nothing proved. Infinitely many K-points on a genus-1 quartic given positive rank of its elliptic model: true in principle, but a proof needs an explicit inverse birational map verified by polynomial identities, which needs a CAS not available here. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 205 | **OpenQuantumProblem35.ame_10_6_open** | open | 2 | Nothing proved. Existence of an absolutely maximally entangled state AME(10,6): listed open. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 206 | **SierpinskiNumber.prime_sierpinski_problem** | open | 2 | Nothing proved. Minimality of 271129 among prime Sierpinski numbers: open (unresolved candidates below it). DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
