@@ -198,6 +198,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 219 | **oeis-a230254** | open | 2 | Nothing proved. n = p + q with p and (p+1)q/2 + 1 prime for every n > 3: open Sun conjecture; no shortcut from the unconstrained q. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 220 | **oeis-a247835** | open | 2 | Nothing proved. A prime r with p^3 <= r^2 <= p^2 q for consecutive primes: needs primes in intervals of length x^(1/3), open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 221 | **OeisA229232.conjecture_1** | open | 2 | Nothing proved. Circular arrangements of 1..n with adjacent products minus one prime, for all n: open; already the degree condition is Linnik-exponent-2 strength. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 222 | **mo-38499** | open | 3 | **`check` ACCEPTED** (4 lines); `backup/mo-38499.lean`. Not on upstream main at 00:33Z. Kind: **R, standard fact already in Mathlib** (mono of sheaves of sets is injective on stalks). No earlier notes. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
@@ -368,3 +369,4 @@ X = degenerate statement (proves nothing about the source problem).
 | mo-484810 | X | Moebius inversion for an arbitrary multiplicative function; nothing about symmetric power L-functions. Other agents have announced the same proof. |
 | mo-38221 | R | The unweighted warm-up fact from the question (boundary of a Hamming ball and its size); the weighted question is not formalised. |
 | mo-378115 | Q (answer: no) | The forum question as formalised: are Pin+ and Pin- the only central extensions of O(V) by C2? Proved they are not: the split extension C2 x O(2) is central and is not a Pin group of Q or -Q (any Pin lift of -id squares to -1). Standard mathematics (H^2(O(2); Z/2) has four classes), formalised from scratch via matrix and quaternion models of the two Clifford algebras; no other PR for this id seen. |
+| mo-38499 | R | Standard fact (a monomorphism of sheaves of sets is injective on stalks), two Mathlib lemmas. |
