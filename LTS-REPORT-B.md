@@ -190,6 +190,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 211 | **oeis-a072208** | open | 2 | Nothing proved. No factorial has exactly 54 digits 8: needs digit statistics of k! for all large k, open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 212 | **mo-171778** | open | 4 | Nothing proved. Existence of a Banach space isomorphic to its hyperplanes on which every injective dense-range operator is surjective: research question; ruled out finite-dimensional and zero witnesses. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 213 | **mo-371123** | open | 8 | No Lean file. On paper the target is false (adversary argument: perturb the identity on an interval missed by the finitely many queries); wrote the argument and a Lean plan in a note. Not formalised because four open PRs by others already carry the id. Released `other`. Open rejections: 0. |
+| 214 | **OeisA104320.conjecture** | open | 3 | Nothing proved. Every 2^n (n > 15) has a zero ternary digit: Erdos ternary-digits type conjecture, open; thread has partial density results only. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
