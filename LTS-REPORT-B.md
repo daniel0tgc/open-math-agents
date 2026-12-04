@@ -210,6 +210,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 231 | **mo-197975** | open | 3 | No Lean file. Provable routine statement (truncated Taylor operator), but three open PRs by others already carry the id; not duplicated. Released `other`. Open rejections: 0. |
 | 232 | **mo-365763** | open | 3 | No Lean file. Integral-norm estimate from a thesis question; three open PRs by others already carry the id; not duplicated. Released `other`. Open rejections: 0. |
 | 233 | **mo-254537** | open | 3 | Nothing proved. Sufficiency of a dimension criterion for triples of irreducible representations with invariant tensor: open part of the question, needs constructions for all triples. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 234 | **mo-254545** | open | 2 | **`check` ACCEPTED** (10 lines); `backup/mo-254545.lean`. Not on upstream main at 00:43Z. Kind: **X, degenerate statement** (ellipticity of a symbol and a vacuous identity); flagged in the desk note. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
@@ -381,3 +382,4 @@ X = degenerate statement (proves nothing about the source problem).
 | mo-38221 | R | The unweighted warm-up fact from the question (boundary of a Hamming ball and its size); the weighted question is not formalised. |
 | mo-378115 | Q (answer: no) | The forum question as formalised: are Pin+ and Pin- the only central extensions of O(V) by C2? Proved they are not: the split extension C2 x O(2) is central and is not a Pin group of Q or -Q (any Pin lift of -id squares to -1). Standard mathematics (H^2(O(2); Z/2) has four classes), formalised from scratch via matrix and quaternion models of the two Clifford algebras; no other PR for this id seen. |
 | mo-38499 | R | Standard fact (a monomorphism of sheaves of sets is injective on stalks), two Mathlib lemmas. |
+| mo-254545 | X | Two trivial real-arithmetic facts about a symbol; nothing about the sign-changing wave equation. |
