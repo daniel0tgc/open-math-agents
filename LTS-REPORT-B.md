@@ -212,6 +212,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 233 | **mo-254537** | open | 3 | Nothing proved. Sufficiency of a dimension criterion for triples of irreducible representations with invariant tensor: open part of the question, needs constructions for all triples. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 234 | **mo-254545** | open | 2 | **`check` ACCEPTED** (10 lines); `backup/mo-254545.lean`. Not on upstream main at 00:43Z. Kind: **X, degenerate statement** (ellipticity of a symbol and a vacuous identity); flagged in the desk note. Lease released `other`. Open rejections: 0. |
 | 235 | **oeis-a046040** | open | 2 | Nothing proved. Exactly 3922 numbers need six positive cubes: the tail (all large n are sums of five cubes) is open. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 236 | **AlgebraicNormality.irrational_algebraic_normal_in_some_base** | open | 2 | Nothing proved. Borel weak normality conjecture for algebraic irrationals: famous open problem. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
