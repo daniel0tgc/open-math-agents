@@ -200,6 +200,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 221 | **OeisA229232.conjecture_1** | open | 2 | Nothing proved. Circular arrangements of 1..n with adjacent products minus one prime, for all n: open; already the degree condition is Linnik-exponent-2 strength. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 222 | **mo-38499** | open | 3 | **`check` ACCEPTED** (4 lines); `backup/mo-38499.lean`. Not on upstream main at 00:33Z. Kind: **R, standard fact already in Mathlib** (mono of sheaves of sets is injective on stalks). No earlier notes. Lease released `other`. Open rejections: 0. |
 | 223 | **mo-429645** | open | 10 | No Lean file. Computed exhaustively (Python) that on D3 the polynomial functions number 324, stabilise with S_6 = S_4, and have maximal degree 5, so the target is true; left a PLAN note with the data and a three-step Lean route. Blocked: the finite closure fact needs a kernel-friendly certificate (naive `decide` over 6^7 words is too large). Released `out_of_time`. Open rejections: 0. |
+| 224 | **mo-381229** | open | 5 | No Lean file. Both parts are easy on paper (inverse of a completely multiplicative f is mu f; delta_1 - 2 delta_2 has a non-summable inverse); three open PRs by others already carry the id, so not duplicated. Released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
