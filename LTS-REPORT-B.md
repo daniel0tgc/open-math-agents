@@ -216,6 +216,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 237 | **mo-240116** | open | 10 | No Lean file. Built on an earlier PLAN note (1024-vertex witness) and found on paper a much smaller witness: the Hoffman-Singleton graph (50 vertices, triangle-free) with feasible matrix (1/50)(I + A/3) of value 10/3 > 3, including an eigenvalue-free PSD argument (M = A + 3I satisfies M^2 = J + 5M). Also flagged that the sSup definition needs a boundedness proof. Not formalised (about a full slot; two open PRs by others carry the id). PLAN note; released `out_of_time`. Open rejections: 0. |
 | 238 | **arxiv-2002.01790** | open | 4 | No Lean file. Routine lower bound K >= sqrt(pi/2) for a Gaussian decoupling constant (one-dimensional test); open PRs by others already carry the id; not duplicated. Released `other`. Open rejections: 0. |
 | 239 | **oeis-a052999** | open | 2 | Nothing proved. Every prime beyond the fourth has another prime with the same nonzero digits: open (primes of sparse digit forms). DEAD END note; released `too_hard`. Open rejections: 0. |
+| 240 | **oeis-a361460** | open | 2 | Nothing proved. Equivalent to a gcd-recurrence sequence taking only values 1 and primes: needs a strong Linnik-type theorem, open. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
