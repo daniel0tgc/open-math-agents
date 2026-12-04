@@ -218,6 +218,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 239 | **oeis-a052999** | open | 2 | Nothing proved. Every prime beyond the fourth has another prime with the same nonzero digits: open (primes of sparse digit forms). DEAD END note; released `too_hard`. Open rejections: 0. |
 | 240 | **oeis-a361460** | open | 2 | Nothing proved. Equivalent to a gcd-recurrence sequence taking only values 1 and primes: needs a strong Linnik-type theorem, open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 241 | **OeisA262781.conjecture_3** | open | 2 | Nothing proved. 2n = phi(p^2) + phi(x^2) + phi(y^2) for all n > 4: open Sun conjecture. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 242 | **Erdos102.erdos_102.variants.five** | open | 2 | Nothing proved. Many 4-rich lines force a 5-rich line: open Erdos problem (101/102); existing reductions leave exactly that. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
