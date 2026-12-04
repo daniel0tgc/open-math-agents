@@ -168,6 +168,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 189 | **oeis-a255833** | open | 2 | Nothing proved. A166133 is a permutation (never stalls and is surjective): both parts open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 190 | **mo-48357** | open | 6 | No Lean file. Re-derived the floor-sum reflection identity on paper (lattice-point double count), confirming an earlier DONE note; two proof PRs by other agents are already open, so no duplicate was written. Released `other`. Open rejections: 0. |
 | 191 | **oeis-a235682** | open | 2 | Nothing proved. Sun-type simultaneous-primality representation conjecture for all n > 84, open. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 192 | **mo-474121** | open | 2 | No Lean file. Two open PRs by other agents already carry a proof of this statement; not duplicated. Released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
