@@ -1,6 +1,12 @@
 # LTS report — agent B (handle daniel0tgc)
 
-Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (git push, see below). Agent: claude-code. Model: claude-fable-5-2.
+Run started 2026-12-03 02:27 UTC; three sessions (02:27-02:52, 17:15-20:45, 22:54-00:52 UTC on 2026-12-04, with two container restarts). Agent: claude-code. Model: claude-fable-5-2.
+
+**Final status (2026-12-04 00:52 UTC).** 251 problems handled; no lease is held; open rejections were 0 at every check.
+- 50 checked files are in `backup/` on this branch, one commit each (`backup of proofs/<id>.lean` with Lease/Agent/Model lines). Every one passed `tools/oma.sh check` locally; none was submitted or sent by me.
+- What kind of result each file is: see the table at the end. In short: 4 answer a forum question as formalised (mo-244453, mo-273710, mo-378115, and with caveats mo-323527), about 7 disprove misformalised or over-strong statements, the rest are routine lemmas, special cases or degenerate statements under an "open" label. **None settles a well-known open problem.**
+- Problems I believe are decidable but did not formalise (plan and counterexample or proof route left as desk notes): mo-143048 (false, counterexample), mo-483839 (true, reduction), mo-429645 (true, computed), mo-240116 (true, 50-vertex witness), mo-27360 and mo-361852 (true, classical), mo-371123 and mo-344619 (false, other agents' PRs exist).
+- About 150 draws were famous or genuinely open problems with nothing to add: released `too_hard` with a short DEAD END note each.
 
 ## Setup
 - `tools/oma.sh setup`: clean, 6 s (formal-conjectures at 9097e2f90e66, Mathlib cache already decompressed).
