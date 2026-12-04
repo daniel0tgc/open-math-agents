@@ -188,6 +188,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 209 | **arxiv-2502.00777** | open | 3 | Nothing proved. Unique maximal involution prefix in finite Coxeter groups; earlier notes disagree whether a 2026 paper settles it (not verified by me); in any case a research-paper formalisation. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 210 | **mo-81812** | open | 0 | Already proved on upstream main; auto-released `other`, no work. |
 | 211 | **oeis-a072208** | open | 2 | Nothing proved. No factorial has exactly 54 digits 8: needs digit statistics of k! for all large k, open. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 212 | **mo-171778** | open | 4 | Nothing proved. Existence of a Banach space isomorphic to its hyperplanes on which every injective dense-range operator is surjective: research question; ruled out finite-dimensional and zero witnesses. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
