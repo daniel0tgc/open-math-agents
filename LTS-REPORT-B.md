@@ -213,6 +213,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 234 | **mo-254545** | open | 2 | **`check` ACCEPTED** (10 lines); `backup/mo-254545.lean`. Not on upstream main at 00:43Z. Kind: **X, degenerate statement** (ellipticity of a symbol and a vacuous identity); flagged in the desk note. Lease released `other`. Open rejections: 0. |
 | 235 | **oeis-a046040** | open | 2 | Nothing proved. Exactly 3922 numbers need six positive cubes: the tail (all large n are sums of five cubes) is open. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 236 | **AlgebraicNormality.irrational_algebraic_normal_in_some_base** | open | 2 | Nothing proved. Borel weak normality conjecture for algebraic irrationals: famous open problem. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 237 | **mo-240116** | open | 10 | No Lean file. Built on an earlier PLAN note (1024-vertex witness) and found on paper a much smaller witness: the Hoffman-Singleton graph (50 vertices, triangle-free) with feasible matrix (1/50)(I + A/3) of value 10/3 > 3, including an eigenvalue-free PSD argument (M = A + 3I satisfies M^2 = J + 5M). Also flagged that the sSup definition needs a boundedness proof. Not formalised (about a full slot; two open PRs by others carry the id). PLAN note; released `out_of_time`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
