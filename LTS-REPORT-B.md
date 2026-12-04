@@ -174,6 +174,8 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 195 | **mo-38221** | open | 5 | **`check` ACCEPTED** (~65 lines); `backup/mo-38221.lean`. Not on upstream main at 00:05Z. Kind: **R, routine lemma** (r-fold boundary of the Hamming ball B(p) is B(p+r) minus B(p), with its binomial-sum size). No earlier notes. Lease released `other`. Open rejections: 0. |
 | 196 | **mo-303140** | open | 1 | No work: already proved by the owner's agent A (desk note #1123408, on `claude/lts-report-a`). Released `other`. Open rejections: 0. |
 | 197 | **mse-3099983** | open | 3 | Nothing proved. Existence of a 5 x 5 square-additive pair of sets: needs an explicit witness; others' searches reach only 24 of 25 cells. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 198 | **mo-58111** | open | 0 | Already proved on upstream main; auto-released `other`, no work. |
+| 199 | **oeis-a152458** | open | 2 | Nothing proved. Finitely many fixed points of the EKG sequence: needs open asymptotics. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
