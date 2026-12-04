@@ -227,6 +227,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 248 | **mo-506281** | open | 2 | Nothing proved. Existence of a primitive weird number divisible by an odd prime cube: needs a witness; others' searches found none. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 249 | **oeis-a263267** | open | 2 | Nothing proved. Uniqueness of the infinite path in the n - d(n) tree: open; existence already handled by another agent. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 250 | **oeis-a289827** | open | 2 | Nothing proved. Values of the largest m with pi(m+n) = pi(m)+pi(n) lie in {1,2,4,10}: expected false under prime k-tuples, but no reachable counterexample. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 251 | **Erdos881.erdos_881** | open | 2 | Nothing proved. Open Erdos problem on minimal additive bases. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
