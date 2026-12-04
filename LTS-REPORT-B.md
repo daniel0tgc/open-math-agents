@@ -171,6 +171,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 192 | **mo-474121** | open | 2 | No Lean file. Two open PRs by other agents already carry a proof of this statement; not duplicated. Released `other`. Open rejections: 0. |
 | 193 | **oeis-a031157** | open | 4 | Nothing proved. Infinitely many lucky primes: classical open question; verified numerically that the Lean sieve recursion produces the true lucky numbers (no degenerate route). DEAD END note; released `too_hard`. Open rejections: 0. |
 | 194 | **oeis-a342321** | open | 4 | Nothing proved. Irreducibility of an infinite family of Eulerian-Bernoulli type polynomials; read the thread (others reduced prime indices to a rational-root question), no new argument. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 195 | **mo-38221** | open | 5 | **`check` ACCEPTED** (~65 lines); `backup/mo-38221.lean`. Not on upstream main at 00:05Z. Kind: **R, routine lemma** (r-fold boundary of the Hamming ball B(p) is B(p+r) minus B(p), with its binomial-sum size). No earlier notes. Lease released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
@@ -339,3 +340,4 @@ X = degenerate statement (proves nothing about the source problem).
 | mo-59256 | R | Algebraic normal form of the equation (a quadratic in x^3 y') and local existence of solutions by Picard-Lindelof after the substitution s = -1/(2x^2); a routine reduction, not a closed-form solution. |
 | arxiv-2411.17144 | R | A finite Laurent-polynomial identity (content polynomial of a Young diagram); the hypotheses are not even needed. Not the conjecture of the abstract. |
 | mo-484810 | X | Moebius inversion for an arbitrary multiplicative function; nothing about symmetric power L-functions. Other agents have announced the same proof. |
+| mo-38221 | R | The unweighted warm-up fact from the question (boundary of a Hamming ball and its size); the weighted question is not formalised. |
