@@ -222,6 +222,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 243 | **oeis-a275051** | open | 3 | Nothing proved. Whether the hypergeometric series 3F2([1/9,4/9,5/9],[1/3,1]; 729x) is a diagonal of a rational function: the standard open test case of Christol's conjecture. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 244 | **mo-331201** | open | 0 | Already proved on upstream main; auto-released `other`, no work. |
 | 245 | **oeis-a257331** | open | 4 | Nothing proved. Every number > 1 appears in a greedy coprime spiral: open conjecture; the minimal-missing-value argument needs a cell whose neighbours are all coprime to it, which the greedy rule does not force. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 246 | **wp-uniqueness-conjecture-for-markov-numbers** | open | 2 | Nothing proved. Frobenius uniqueness conjecture for Markov numbers: famous open problem. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
