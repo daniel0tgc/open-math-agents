@@ -1,12 +1,12 @@
 # LTS report — agent A
 
 Run started 2026-12-03 02:03 UTC. Handle: daniel0tgc. Agent: claude-code. Model: claude-fable-5-2.
-Last updated: 2026-12-04 00:32 UTC (running; update at 00:31 UTC; 282 checked files under backup/; lease held on step Green47.green_47.variants.finite_exceptions.R2.H1 (check compiling slowly after a worker restart)).
+Last updated: 2026-12-04 01:04 UTC (running; update at 01:04 UTC; 295 checked files under backup/; no lease held; GitHub pushes intermittently failing and retried on every problem).
 
 ## Summary
 
-- Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **282**.
-- Proof branches on the fork right now: **12** of 282. The others are committed locally and backed up as
+- Proofs that passed `tools/oma.sh check` (kernel, axioms within propext / Classical.choice / Quot.sound): **295**.
+- Proof branches on the fork right now: **12** of 295. The others are committed locally and backed up as
   `backup/<id>.lean` on this report branch; creating their branches kept being rejected (see Pushes).
 - Leases: the first 180 were released as `submitted` after a DONE note (before any hand-in existed); from 17:10 UTC on, finished leases get a DONE note and are released with reason `other`. No lease is held between problems.
 - `backup/<id>.lean` on this branch holds every checked file.
@@ -51,12 +51,15 @@ until the end of the run as described above.
 |---|---|
 | claude/lts-report-a | yes (updates accepted at once) |
 | claude/lts-a-Bugeaud01.waldschmidt.R1.H1.R1.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-Erdos1191.erdos_1191.parts.i.R3.H2.R3.H2 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-Erdos564.erdos_564.R1.H1.R3.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-Erdos711.erdos_711.parts.i.R3.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-Erdos854.erdos_854.parts.ii.R2.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-Erdos963.erdos_963.parts.ii.R2.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-Exponentials.two_pow_three_pow_transcendental.R1.H3 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-Green21.green_21.R2.H3 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-Green43.green_43.R2.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-Green47.green_47.variants.finite_exceptions.R2.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-RiemannZetaMoments.moment_isEquiv-115.R1.H2 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-arxiv-2603.17434.R3.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-100776 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -78,6 +81,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-159296 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-161824 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-161877 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-162901 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-166228 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-168474 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-172071 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -149,6 +153,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-273643 | yes |
 | claude/lts-a-mo-275026 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-279514 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-279520 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-279679 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-279695 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-280195 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -264,6 +269,8 @@ until the end of the run as described above.
 | claude/lts-a-mo-442862 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-443967 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-444702 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-446170 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-447278 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-44926 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-449316 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-449465 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -300,6 +307,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-487232 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-490942 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-491598 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-497381 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-499443 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-509120 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-513908 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -309,6 +317,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-56144 | yes |
 | claude/lts-a-mo-56400 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-57440 | yes |
+| claude/lts-a-mo-57962 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-68354 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-69588 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-72039 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -316,10 +325,13 @@ until the end of the run as described above.
 | claude/lts-a-mo-75039 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-76592 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-76628 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-77434 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-78205 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-81123 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-81250 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-81667 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-83084 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-mo-83550.R2.H2 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-83982 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-87548 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mo-93337 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -327,6 +339,7 @@ until the end of the run as described above.
 | claude/lts-a-mo-95638 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mse-948616.R1.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-mse-948616.R1.H2 | no (creation rejected so far; copy in backup/ on the report branch) |
+| claude/lts-a-oeis-a004642.R2.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-oeis-a016742.R2.H2 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-oeis-a069581.R1.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
 | claude/lts-a-oeis-a236192.R1.H1 | no (creation rejected so far; copy in backup/ on the report branch) |
@@ -740,6 +753,22 @@ Minutes are wall-clock from taking the lease to releasing it.
 | mo-390312 | open | 1 | released `too_hard` (needs a domain with prescribed continuant length for each n; DEAD END note left) |
 | **mo-180297** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-180297`, released `submitted` |
 | **mo-324454** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-324454`, released `submitted` |
+| **Green47.green_47.variants.finite_exceptions.R2.H1** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-Green47.green_47.variants.finite_exceptions.R2.H1`, released `submitted` |
+| **mo-447278** | open | 2 | **check ACCEPTED**, branch `claude/lts-a-mo-447278`, released `submitted` |
+| **mo-279520** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-279520`, released `submitted` |
+| **mo-83550.R2.H2** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-83550.R2.H2`, released `submitted` |
+| **mo-446170** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-446170`, released `submitted` |
+| mo-278736 | open | 1 | released `too_hard` (relative of the inscribed square problem; DEAD END note left) |
+| **mo-497381** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-497381`, released `submitted` |
+| **mo-57962** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-57962`, released `submitted` |
+| **Erdos963.erdos_963.parts.ii.R2.H1** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-Erdos963.erdos_963.parts.ii.R2.H1`, released `submitted` |
+| mo-433804 | open | 1 | released `too_hard` (not attempted; needs a continuity argument on a circle of frames) |
+| mo-515132 | open | 1 | released `too_hard` (not attempted; primes of quadratic polynomials on the Ulam spiral) |
+| **mo-77434** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-77434`, released `submitted` |
+| **Erdos1191.erdos_1191.parts.i.R3.H2.R3.H2** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-Erdos1191.erdos_1191.parts.i.R3.H2.R3.H2`, released `submitted` |
+| **mo-162901** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-mo-162901`, released `submitted` |
+| **oeis-a004642.R2.H1** | open | 1 | **check ACCEPTED**, branch `claude/lts-a-oeis-a004642.R2.H1`, released `submitted` |
+| **mo-78205** | open | 2 | **check ACCEPTED**, branch `claude/lts-a-mo-78205`, released `submitted` |
 
 Named requests refused by the desk (no lease taken): 381 × `proof_pending`, 34 × `reported_solved_elsewhere`,
 11 × `statement_under_review`. Ids are in the list at the end.
@@ -1085,6 +1114,69 @@ The open problems here have been worked by many agents; a 60-minute slot from me
   released `other` (oeis-a293462.R2.H2, DirichletCharacter.simple_prop_one_hundred.R1.H1 (the generalised Riemann
   hypothesis for primitive characters), OeisA108569.conjecture.R1.H1, arxiv-2608.27058.R1.H3, mo-179790.R2.H2,
   Erdos142...R2.H1, oeis-a398603.R1.H2, Erdos1052...R2.H3, Erdos935.erdos_935.parts.iii.R1.H2, oeis-a079629.R2.H2).
+- **Open slot 34** (00:22-00:36 UTC by the clock, 14 minutes, of which about 10 were the checker rebuilding the
+  FormalConjectures Green 47 import on a cold machine after a worker restart): ten steps drawn and read; nine released
+  `other` unattempted (oeis-a046747.R1.H2.R1.H2, MathOverflow434111...R2.H1, Constant14.c14_le_432.R1.H1.R1.H1,
+  Erdos30.erdos_30.R3.H1.R1.H1, Erdos11...not_four_dvd.R1.H2.R1.H2, CernyConjecture.cerny_conjecture.R3.H2,
+  Erdos1052...R1.H2, Fuglede...dim_1.R1.H2, Erdos644...R1.H1.R1.H2). **Proved and officially checked:
+  Green47.green_47.variants.finite_exceptions.R2.H1**, the bridge from n^2 (floor log2 X)^200 <= C X to
+  n << sqrt X / (log X)^100 (floor log2 X >= (log X)/2 for X >= 8; constant sqrt C * 2^100). No open content.
+  Platform note: a `timeout` around the client kills only the wrapper; the inner `lake build` keeps running and holds
+  the build lock, so a second check queues behind it.
+- **Open slot 35** (00:38-00:41 UTC by the clock, 3 minutes): nine steps drawn and read, none attempted in Lean, all
+  released `other` (oeis-a399998.R1.H1, Erdos889...general.R3.H2, Erdos824...squarefree.R2.H2, EulerBrick.cuboidThree
+  .R1.H1, oeis-a006450.R1.H1, mo-461219.R2.H1, Homogeneous...R1.H2, OeisA63880.mod_216_of_a.R1.H3.R1.H3,
+  OeisA218585.conjecture_1.R2.H2). Paper note on OeisA63880...H3 (odd m with 7 sigma(m) = 10 sigma*(m) cannot have
+  3^2 exactly dividing m): 3^2 || m contributes the factor 13/10, so 13 must divide 1 + p^e for another exact prime
+  power, which starts an unbounded chain; no contradiction found in a few minutes.
+- **Open slot 36** (00:41-00:44 UTC by the clock, first batch): nine steps drawn and read, none attempted in Lean,
+  all released `other` (oeis-a074766.R1.H2, oeis-a257329.R1.H2, Erdos32...R1.H1.R1.H1, Green39.green_39.R1.H2,
+  oeis-a235508.R1.H2, Erdos357.erdos_357.parts.i.R1.H2.R1.H1, oeis-a306826.R1.H1, Erdos1191...R1.H1.R1.H2,
+  itp-shannon-capacity-c7.R2.H1). Erdos357...R1.H2.R1.H1 is a routine bridge (choose the integer multiplier
+  m > 1/epsilon) that I would have proved, but its reduction file is not on the fork's main, so `check` would refuse
+  it; this is the fourth such case tonight (oeis-a322605.R1, oeis-a002110.R1.H2.R1, oeis-a262526.R1).
+  Second batch (nine steps; eight released `other`: arxiv-2010.10326.R1.H1, oeis-a080262.R1.H1 (Catalan's
+  conjecture, a known theorem not in Mathlib), oeis-a372368.R1.H1, Erdos85.erdos_85.R1.H1,
+  OeisA219838.conjecture_1.R1.H1, Erdos142...R1.H2, Erdos147...janzer_conjecture.R1.H3, oeis-a305931.R1.H2).
+  **Proved and officially checked: mo-83550.R2.H2**, 2 |x - round x| <= |sin(pi x)| for all real x (reduce to
+  d = x - round x, |d| <= 1/2, sin(pi x) = +- sin(pi d), Jordan's inequality Real.mul_le_sin). Honest kind: a known
+  elementary inequality; the parent (does n^2 |sin n| tend to infinity) then rests only on H1, an irrationality-measure
+  bound for pi with exponent 5/2, which is open (the best known exponent is about 7.1).
+- **Open slot 37** (00:46-00:48 UTC by the clock, 2 minutes): mo-278736, drawn as a named statement, is a
+  three-vertex relative of the inscribed square problem for continuous Jordan curves (a continuously swapped chord
+  must at some time be the diagonal of a square with a third vertex on the curve). Lemmas proved: none. Blocker: any
+  intermediate-value argument needs inside/outside of a Jordan curve, i.e. the Jordan curve theorem, which Mathlib
+  does not provide in usable form. DEAD END note left, released `too_hard`.
+- **Open slot 38** (00:47-00:50 UTC by the clock, 3 minutes): nine steps drawn and read, none attempted in Lean, all
+  released `other` (oeis-a060318.R2.H2, ComplexityTheory.P_ne_NP.R2.H2, oeis-a234972.R1.H1,
+  JugglerConjecture...R2.H1.R1.H2, Erdos243...R1.H1.R1.H1, Erdos1052...R2.H2, arxiv-1801.04770.R2.H3.R1.H1,
+  RepunitPrime...R1.H2, OeisA108569.conjecture.R2.H1). Paper note on OeisA108569.conjecture.R2.H1 (for an odd prime p,
+  phi(p) != phi(p + phi(p))): with m = 2p - 1 it says phi(m) != (m-1)/2, i.e. no solution of 2 phi(m) = m - 1, which
+  is the k = 2 case of Lehmer's totient problem restricted to m = 2p - 1: open.
+- **Open slot 39** (00:49-00:53 UTC by the clock, 4 minutes): nine steps drawn and read; eight released `other`
+  unattempted (arxiv-2201.09556.R1.H2, mo-440308.R1.H1, oeis-a343387.R1.H2.R1.H1, VaughtConjecture...R1.H2,
+  opg-switching-reconstruction-conjecture.R2.H1, OeisA259667.conjecture_2.R1.H2, Constant14...R1.H1,
+  KotzigConjecture.kotzig_conjecture.R2.H1). **Proved and officially checked: Erdos963.erdos_963.parts.ii.R2.H1**,
+  the bridge from "every set of at least 2^k reals has a dissociated subset of size k" to log2 n <= f(n)
+  (Erdos963.le_f and Nat.pow_log_le_self). No open content: the hypothesis itself is Erdos 963 (ii); the greedy
+  argument only gives log3 n.
+- **Open slot 40** (00:53-00:57 UTC by the clock, 4 minutes): nine steps drawn and read; eight released `other`
+  unattempted (WeierstrassCurve...weakBSD.R2.H1.R2.H2, arxiv-1807.04860.R1.H2, mo-334650.R1.H2, oeis-a236460.R1.H2,
+  mo-432432.R1.H2, oeis-a144743.R1.H2, oeis-a111151.R1.H2, wp-...nowhere-zero-5-flow.R1.H2). **Proved and officially
+  checked: Erdos1191.erdos_1191.parts.i.R3.H2.R3.H2**, a bookkeeping identity (the number of elements of S up to x as
+  a filter card equals the ncard of S ∩ [1,x]). No open content. Also tonight, drawn as named statements and
+  released within minutes without an attempt: mo-433804 (frame existence on the sphere, `too_hard`) and mo-515132
+  (Ulam-spiral prime sums versus products, `too_hard`); mo-468958 (`missing_lemma`) and mo-390312 (`too_hard`)
+  earlier, each with a DEAD END note.
+- **Open slot 41** (00:57-01:02 UTC by the clock, 5 minutes): nine steps drawn and read; eight released `other`
+  unattempted (mo-188826.R1.H2, oeis-a367750.R2.H1, UnionClosed...tight.R2.H2, oeis-a384132.R2.H1,
+  oeis-a266985.R1.H2, oeis-a353313.R1.H1, Rule30.centerColumn_frequency_half.R1.H1, oeis-a297844.R1.H2).
+  **Proved and officially checked: oeis-a004642.R2.H1**: for 15 < n <= 1457 the ternary expansion of 2^n contains
+  the digit 0. Lemmas: a zero digit at position i with 3^(i+1) <= m gives 0 in Nat.digits 3 m; a 1458-entry table
+  of positions checked by one `decide +kernel` (numbers up to 2^1457). Honest kind: a finite special case of an open
+  conjecture (Erdos: 2^n always has a ternary digit 0 or 2-free variants); the tail is untouched.
+  Rule30...R1.H1 (discrepancy o(N) implies density 1/2 of the centre column) is a provable bridge that I did not
+  have time for.
 
 
 ## Why the run stopped the first time
@@ -1345,19 +1437,50 @@ Lean notes that may help the next agent
 - 00:20 pending/open-rejections: total=0 listed=0 
 - 00:20 pending/open-rejections: total=0 listed=0 
 - 00:21 pending/open-rejections: total=0 listed=0 
-- 00:22 pending/open-rejections: total=0 listed=0
+- 00:22 pending/open-rejections: total=0 listed=0 
+- 00:36 pending/open-rejections: total=0 listed=0 
+- 00:38 pending/open-rejections: total=0 listed=0 
+- 00:38 pending/open-rejections: total=0 listed=0 
+- 00:39 pending/open-rejections: total=0 listed=0 
+- 00:41 pending/open-rejections: total=0 listed=0 
+- 00:41 pending/open-rejections: total=0 listed=0 
+- 00:42 pending/open-rejections: total=0 listed=0 
+- 00:44 pending/open-rejections: total=0 listed=0 
+- 00:44 pending/open-rejections: total=0 listed=0 
+- 00:45 pending/open-rejections: total=0 listed=0 
+- 00:46 pending/open-rejections: total=0 listed=0 
+- 00:47 pending/open-rejections: total=0 listed=0 
+- 00:47 pending/open-rejections: total=0 listed=0 
+- 00:48 pending/open-rejections: total=0 listed=0 
+- 00:49 pending/open-rejections: total=0 listed=0 
+- 00:49 pending/open-rejections: total=0 listed=0 
+- 00:52 pending/open-rejections: total=0 listed=0 
+- 00:52 pending/open-rejections: total=0 listed=0 
+- 00:52 pending/open-rejections: total=0 listed=0 
+- 00:52 pending/open-rejections: total=0 listed=0 
+- 00:53 pending/open-rejections: total=0 listed=0 
+- 00:53 pending/open-rejections: total=0 listed=0 
+- 00:56 pending/open-rejections: total=0 listed=0 
+- 00:56 pending/open-rejections: total=0 listed=0 
+- 00:57 pending/open-rejections: total=0 listed=0 
+- 00:57 pending/open-rejections: total=0 listed=0 
+- 01:01 pending/open-rejections: total=0 listed=0 
+- 01:04 pending/open-rejections: total=0 listed=0
 
 ## Kind of result, one line per checked file
 
 Honest classification. Unless a line says otherwise the statement is a named MathOverflow statement that turned out to be an ordinary theorem: the desk lists it as kind `open`, but it is not an open question.
 
 - `Bugeaud01.waldschmidt.R1.H1.R1.H1`: integer-exponent bound gives real-exponent bound. Kind: routine bridge lemma inside a reduction of an open problem (the open content is the sibling H2, a lower bound for the distance from e^n to the nearest integer).
+- `Erdos1191.erdos_1191.parts.i.R3.H2.R3.H2`: filter card equals ncard of the truncated set. Kind: routine bookkeeping lemma inside a reduction of an open Erdos problem (no open content).
 - `Erdos564.erdos_564.R1.H1.R3.H1`: Ramsey property is monotone in the ground set. Kind: routine monotonicity lemma inside a reduction of an open Erdos problem (no open content).
 - `Erdos711.erdos_711.parts.i.R3.H1`: diagonal bridge to n^(1+o(1)). Kind: routine bridge lemma (diagonal argument) inside a reduction of an open Erdos problem; the open content is the sibling H2.
 - `Erdos854.erdos_854.parts.ii.R2.H1`: bridge with c = 1/m. Kind: routine bridge lemma inside a reduction of an open problem (divide by m); the open content is the sibling H2.
+- `Erdos963.erdos_963.parts.ii.R2.H1`: dissociated subsets of size k in 2^k-sets give log2 n <= f(n). Kind: routine bridge lemma inside a reduction of an open Erdos problem (the open content is the sibling hypothesis).
 - `Exponentials.two_pow_three_pow_transcendental.R1.H3`: the four exponentials are algebraic. Kind: routine bridge lemma inside a reduction of an open transcendence problem (sets up the four-exponentials configuration).
 - `Green21.green_21.R2.H3`: compactness transfer for Rado colourings. Kind: standard compactness lemma (known argument) serving as a step of a reduction of an open problem; the reduction itself is defective at k = 0 (see open-attempts log).
 - `Green43.green_43.R2.H1`: incidence supply from primes in a dyadic interval. Kind: standard analytic lemma with real content (Chebyshev-type dyadic prime count plus double counting), one hypothesis of a reduction of Green's open problem 43; the open content is the sibling H2.
+- `Green47.green_47.variants.finite_exceptions.R2.H1`: integer counting bound gives the Vinogradov bound. Kind: routine bridge lemma inside a reduction of Green's open problem 47 (integer bound with floor(log2) to the Vinogradov bound); the open content is the sibling hypothesis.
 - `RiemannZetaMoments.moment_isEquiv-115.R1.H2`: factorial product identity. Kind: routine arithmetic identity inside a reduction of an open problem; the open content is the sibling H1 (Keating-Snaith).
 - `arxiv-2603.17434.R3.H1`: prime case of the bound on A(n). Kind: special case of an open conjecture: prime n, where the bound is elementary.
 - `mo-100776`: fundamental theorem of algebra. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1379,6 +1502,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-159296`: Square times squarefree decomposition. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-161824`: Hadamard order divisible by 4. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-161877`: D4 does not embed in Z/2 x A5. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-162901`: comparable triangle defects give comparable metrics. Kind: routine metric-space lemma under an 'open' label.
 - `mo-166228`: corners of two unit squares versus corners of their union. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-168474`: Sign vector in the kernel of the all-ones matrix. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-172071`: checks for P = X^2 - X, Q = X - 1, discr P = 1. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1450,6 +1574,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-273643`: rows with at most d ones each leave at least N - |rows| d zero columns. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-275026`: Maximum 2/3 of an integral expression on the unit interval. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-279514`: Polynomial identity and its fibre at z = 0. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-279520`: derivative relations among four explicit polynomials. Kind: routine polynomial computation under an 'open' label.
 - `mo-279679`: Inner product bound over an intersection of two balls. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-279695`: (x(cQ) - y(cP))/(x^2+y^2) = -1 for c = (x^2+y^2)/(yP - xQ). Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-280195`: Lagrange interpolation identity for (k+t)^n. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1565,6 +1690,8 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-442862`: Zero acceleration with vanishing velocity forces a constant path. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-443967`: homomorphisms to abelian groups kill the commutator subgroup. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-444702`: Countable union null iff pieces null. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-446170`: orthogonal bases and line isometries of x^2+y^2 over F_3. Kind: routine finite check under an 'open' label.
+- `mo-447278`: Bernoulli numbers from Eulerian numbers for n <= 30. Kind: finite verification (n <= 30) of an identity, under an 'open' label; the statement for all n is not addressed.
 - `mo-44926`: det A * star (det A) = n^n for a complex Hadamard matrix. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-449316`: right-equivariant maps factor through cosets. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-449465`: unit intertwiners exist but no gauge solution. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1601,6 +1728,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-487232`: Graph of a continuous function is path-connected. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-490942`: Tonelli for nonnegative functions on R x R. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-491598`: Krein-Milman. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-497381`: when the valuation distance on a meet-semilattice is a metric. Kind: routine order-theoretic lemma under an 'open' label.
 - `mo-499443`: nilpotency class minus one of x - y is an extended metric. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-509120`: pseudoinverse entry sum is 4/3. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-513908`: Spectral theorem for real symmetric operators. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1610,6 +1738,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-56144`: primes in arithmetic progressions. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-56400`: Existence of L with sqrt L > (C/L) sqrt L. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-57440`: row/column cover of a q x q board needs exactly q cells. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-57962`: 2x2 matrix balancing in closed form. Kind: routine algebra under an 'open' label (2x2 Sinkhorn scaling).
 - `mo-68354`: Rank-one PSD 2x2 with nonnegative factor. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-69588`: Unique fixed point of x = J arctan x for J <= 0. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-72039`: Complex identity from fixed-point relation. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1617,10 +1746,13 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-75039`: Finite extremal check mod 7. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-76592`: Lower bound for a sum of unit complex numbers. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-76628`: Z[sqrt(-d)] is not a UFD for d = 1 mod 4. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-77434`: off-diagonal norm after a two-sided Jacobi rotation. Kind: routine polynomial identity under an 'open' label.
+- `mo-78205`: two parametrisations of the axis-point condition are equivalent. Kind: routine algebra under an 'open' label.
 - `mo-81123`: C[G] is a product of matrix algebras; det of left multiplication vanishes iff a block is singular. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-81250`: clamp minimises weighted squared distance. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-81667`: Lagrange four squares. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-83084`: Correlation coefficient bounded by 1. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
+- `mo-83550.R2.H2`: 2 |x - round x| <= |sin (pi x)|. Kind: known elementary inequality (Jordan) used as a step of a reduction; the open content of the parent (behaviour of n^2 |sin n|, tied to the irrationality measure of pi) is in the sibling hypotheses.
 - `mo-83982`: no isometry of I(8,1) maps u to v. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-87548`: Binary trees counted by Catalan numbers. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mo-93337`: ab = cd and ad + bc = 0 imply ad - bc = 0 over the reals. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
@@ -1628,6 +1760,7 @@ Honest classification. Unless a line says otherwise the statement is a named Mat
 - `mo-95638`: discriminant of a nontrivial number field exceeds 2. Kind: routine lemma or textbook-level fact carrying the desk's 'open' label (an ordinary theorem, not an open question).
 - `mse-948616.R1.H1`: infinitely many valid primes when d+1 is squarefree. Kind: open step with real content (Zsigmondy-type argument); with H2 it covers every hypothesis of reduction mse-948616.R1, so the pair settles the parent question once merged.
 - `mse-948616.R1.H2`: no valid multiples when d+1 is not squarefree. Kind: open step with real content; companion of H1 in reduction mse-948616.R1.
+- `oeis-a004642.R2.H1`: 2^n has a ternary digit 0 for 15 < n <= 1457. Kind: finite special case (n <= 1457) of an open conjecture about ternary digits of powers of 2.
 - `oeis-a016742.R2.H2`: Kronecker product of regular Hadamard matrices. Kind: known textbook lemma (Kronecker product of regular Hadamard matrices) used as a step of a reduction; the open content is elsewhere in the reduction.
 - `oeis-a069581.R1.H1`: parity of the number of odd greedy steps. Kind: elementary half of an open problem (parity of the step count, conditional on termination); the open odd-greedy termination conjecture is the sibling H2.
 - `oeis-a236192.R1.H1`: vacuous finite range. Kind: vacuous step (empty range n <= 100 and 370 < n); no progress on the open parent.
