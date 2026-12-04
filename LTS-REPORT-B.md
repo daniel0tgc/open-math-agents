@@ -203,6 +203,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 224 | **mo-381229** | open | 5 | No Lean file. Both parts are easy on paper (inverse of a completely multiplicative f is mu f; delta_1 - 2 delta_2 has a non-summable inverse); three open PRs by others already carry the id, so not duplicated. Released `other`. Open rejections: 0. |
 | 225 | **Mersenne.squarefree_mersenne_of_prime** | open | 2 | Nothing proved. Squarefreeness of Mersenne numbers with prime exponent: famous open problem (Wieferich connection). DEAD END note; released `too_hard`. Open rejections: 0. |
 | 226 | **mo-460225** | open | 6 | Nothing proved. Needs a counterexample representation of SO(k) whose orbit of a 2-plane stays in a Schubert hypersurface; ruled out the standard and degenerate candidates on paper, no candidate found. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 227 | **SolitaryNumber.is_ten_solitary** | open | 1 | Second deal of problem 128; unchanged, open. Released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
