@@ -179,6 +179,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 200 | **Fermat.infinite_fermat_composite** | open | 2 | Nothing proved. Infinitely many composite Fermat numbers: famous open problem. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 201 | **mo-27360** | open | 5 | No Lean file. Target is the classical finiteness of Ext computed from an injective resolution; left a note with a dimension-shifting proof route that avoids balancing. Blocked: long exact sequence for the statement's own cycles/boundaries, several hours. Released `out_of_time`. Open rejections: 0. |
 | 202 | **mo-322336** | open | 4 | Nothing proved. Limit of the anti-sorted inner product of Gaussian order statistics; built on an earlier route note and observed that the triangular-array form forces quantitative per-n bounds. Blocked: order-statistics estimates absent from Mathlib. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 203 | **mo-93997** | open | 2 | Nothing proved. A pattern of avoidability index 6: known open problem in combinatorics on words. DEAD END note; released `too_hard`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
