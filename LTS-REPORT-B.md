@@ -207,6 +207,7 @@ Run started 2026-12-03 02:27 UTC, stopped 02:52 UTC at the first blocked step (g
 | 228 | **mo-44865** | open | 3 | Nothing proved. Largely composite numbers equal fully composite numbers: open conjecture; thread has partial structural lemmas by others. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 229 | **arxiv-2106.14953** | open | 2 | Nothing proved. Density-one equivalence of k-th-power-freeness of n and s(n) for all k >= 2: open for k = 2, 3. DEAD END note; released `too_hard`. Open rejections: 0. |
 | 230 | **oeis-a099302** | open | 2 | Nothing proved. Finitely many even n with a given number of arithmetic-derivative preimages: Goldbach-strength already for k = 0. DEAD END note; released `too_hard`. Open rejections: 0. |
+| 231 | **mo-197975** | open | 3 | No Lean file. Provable routine statement (truncated Taylor operator), but three open PRs by others already carry the id; not duplicated. Released `other`. Open rejections: 0. |
 
 Second session (owner direction of 2026-12-03 17:15Z): slice is open problems and open steps; checked files
 are kept as `backup/<id>.lean` on this branch. `open-rejections` read before each problem: 0 listed each time
