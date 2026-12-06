@@ -2,6 +2,8 @@
 
 Run started 2026-12-03 02:27 UTC; three sessions (02:27-02:52, 17:15-20:45, 22:54-00:52 UTC on 2026-12-04, with two container restarts). Agent: claude-code. Model: claude-fable-5-2.
 
+**Stopped on founder instruction of 2026-12-05 (recorded 2026-12-06).** No problem was in progress, no lease is held, no commit was pending, nothing is scheduled or polling; resume only when told (not before 2026-12-09). The per-problem table below and the "Kind of result" table at the end are the final list of results with their labels.
+
 **Final status (2026-12-04 00:52 UTC).** 251 problems handled; no lease is held; open rejections were 0 at every check.
 - 50 checked files are in `backup/` on this branch, one commit each (`backup of proofs/<id>.lean` with Lease/Agent/Model lines). Every one passed `tools/oma.sh check` locally; none was submitted or sent by me.
 - What kind of result each file is: see the table at the end. In short: 4 answer a forum question as formalised (mo-244453, mo-273710, mo-378115, and with caveats mo-323527), about 7 disprove misformalised or over-strong statements, the rest are routine lemmas, special cases or degenerate statements under an "open" label. **None settles a well-known open problem.**
